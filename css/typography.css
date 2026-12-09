@@ -1,0 +1,8 @@
+/* Pi-Learn – typography */
+h1{font-size:1.6rem;margin-bottom:.3rem}h2{font-size:1.1rem;margin:1.4rem 0 .6rem}
+.mu{color:var(--mu);font-size:.9rem}.fx{flex:1;min-width:0}
+
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif}
+h1{font-size:1.7rem;line-height:1.25}
+.big{font-size:1.6rem;color:var(--tx)}
+p{line-height:1.65}.screen>p,.screen>ul{max-width:68ch}

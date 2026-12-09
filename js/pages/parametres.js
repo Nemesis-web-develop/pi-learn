@@ -1,0 +1,6 @@
+/* Pi-Learn – écran « parametres » */
+V.settings=()=>{
+ const sw=(k,l,on)=>`<div class="card row"><span class="fx">${l}</span><button class="sw ${on?"on":""}" role="switch" aria-checked="${on}" aria-label="${l}" data-a="tg" data-k="${k}"></button></div>`;
+ const sl=(k,l,o)=>`<div class="card row"><span class="fx">${l}</span><select data-a="sel" data-k="${k}" style="width:auto" aria-label="${l}">${o.map(v=>`<option ${String(v)===String(S[k])?"selected":""}>${v}</option>`).join("")}</select></div>`;
+ return `<h1>Paramètres</h1><div style="margin-top:.8rem">${sw("dark","Mode sombre",S.theme==="dark")}${sl("lang","Langue",["Français","English"])}${sw("notif","Notifications",S.notif)}${sl("voice","Audio : voix",["Amina","Paul"])}${sl("speed","Audio : vitesse",[0.75,1,1.25,1.5])}${sl("fs","Police (px)",[14,16,18])}${sw("motion","Animations",S.motion)}${sw("sync","Synchronisation",S.sync)}<div class="card row"><span class="fx">Dernière synchronisation : ${S.lastSync?new Date(S.lastSync).toLocaleString("fr-FR"):"jamais"}</span><button class="btn s" data-a="sync">Synchroniser</button></div></div>
+ <h2>Téléchargements</h2>${[...S.dl].map(i=>`<div class="card row"><span class="fx">${esc(CH[i].t)}</span><button class="btn s" data-a="dl" data-id="${i}">Retirer</button></div>`).join("")||'<p class="mu">Aucun téléchargement.</p>'}`};

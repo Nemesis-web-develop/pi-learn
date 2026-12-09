@@ -1,0 +1,8 @@
+/* Pi-Learn – écran « profil » */
+const AV=["assets/avatars/a1.svg","assets/avatars/a2.svg","assets/avatars/a3.svg","assets/avatars/a4.svg","assets/avatars/a5.svg","assets/avatars/a6.svg"];
+V.profile=()=>`<img class="av" src="${AV[S.avatar-1]}" alt="Avatar" width="84" height="84"><div class="row g8" style="justify-content:center">${[1,2,3,4,5,6].map(n=>`<button class="ib" data-a="avatar" data-v="${n}" aria-label="Avatar ${n}" aria-pressed="${S.avatar===n}"><img src="${AV[n-1]}" alt="" width="36" height="36" style="border-radius:50%;opacity:${S.avatar===n?1:.5}"></button>`).join("")}</div><h1 style="text-align:center">Étudiant Pi</h1><p class="mu" style="text-align:center">Licence 2 – Informatique</p>
+<div class="card"><div class="row"><b class="fx">Niveau ${Math.floor(ST.xp/500)+1}</b><span class="mu">${ST.xp} XP</span></div>${bar(ST.xp%500/5)}</div>
+<h2>Objectifs</h2>${[["Terminer l’UE INF101",100],["Étudier 60 min par jour",78],["Atteindre 85 % aux QCM",92]].map(g=>`<div class="card"><div class="row"><span class="fx">${g[0]}</span><span class="mu">${g[1]} %</span></div>${bar(g[1],"var(--g)")}</div>`).join("")}
+<h2>Badges</h2><div class="grid">${[["🔥","Série de 7 jours",1],["🎯","QCM parfait",1],["📚","10 chapitres terminés",1],["🌙","Révision de nuit",0],["⚡","5 révisions express",0],["🏆","UE terminée",1]].map(b=>`<div class="card" style="text-align:center;opacity:${b[2]?1:.4}"><div style="font-size:2rem">${b[0]}</div><div class="mu">${b[1]}</div></div>`).join("")}</div>
+<div class="row g8" style="margin-top:1rem"><button class="btn" data-go="#/quests">Défis et badges</button><button class="btn s" data-go="#/settings">Paramètres</button></div>`;
+Object.assign(A,{avatar(d){S.avatar=+d.v;save();draw()}});

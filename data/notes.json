@@ -1,0 +1,402 @@
+[
+ {
+  "id": 0,
+  "ch": 0,
+  "t": "Note : Variables et types",
+  "b": "À retenir : Case mémoire nommée qui contient une valeur d’un type donné. Refaire le QCM avant l’examen.",
+  "d": "1 déc.",
+  "fav": true
+ },
+ {
+  "id": 1,
+  "ch": 1,
+  "t": "Note : Boucles",
+  "b": "À retenir : Structure qui répète des instructions tant qu’une condition est vraie. Refaire le QCM avant l’examen.",
+  "d": "2 déc.",
+  "fav": false
+ },
+ {
+  "id": 2,
+  "ch": 2,
+  "t": "Note : Tableaux",
+  "b": "À retenir : Suite de valeurs de même type accessibles par leur indice. Refaire le QCM avant l’examen.",
+  "d": "3 déc.",
+  "fav": false
+ },
+ {
+  "id": 3,
+  "ch": 3,
+  "t": "Note : Récursivité",
+  "b": "À retenir : Fonction qui s’appelle elle-même jusqu’à un cas de base. Refaire le QCM avant l’examen.",
+  "d": "4 déc.",
+  "fav": false
+ },
+ {
+  "id": 4,
+  "ch": 4,
+  "t": "Note : Complexité",
+  "b": "À retenir : Mesure du coût d’un algorithme selon la taille des données. Refaire le QCM avant l’examen.",
+  "d": "5 déc.",
+  "fav": false
+ },
+ {
+  "id": 5,
+  "ch": 5,
+  "t": "Note : Limites",
+  "b": "À retenir : Valeur vers laquelle tend une fonction quand x s’approche d’un point. Refaire le QCM avant l’examen.",
+  "d": "6 déc.",
+  "fav": false
+ },
+ {
+  "id": 6,
+  "ch": 6,
+  "t": "Note : Continuité",
+  "b": "À retenir : Propriété d’une fonction dont la courbe se trace sans rupture. Refaire le QCM avant l’examen.",
+  "d": "7 déc.",
+  "fav": false
+ },
+ {
+  "id": 7,
+  "ch": 7,
+  "t": "Note : Dérivées",
+  "b": "À retenir : Taux de variation instantané d’une fonction en un point. Refaire le QCM avant l’examen.",
+  "d": "8 déc.",
+  "fav": false
+ },
+ {
+  "id": 8,
+  "ch": 8,
+  "t": "Note : Intégrales",
+  "b": "À retenir : Aire algébrique sous la courbe d’une fonction. Refaire le QCM avant l’examen.",
+  "d": "9 déc.",
+  "fav": false
+ },
+ {
+  "id": 9,
+  "ch": 9,
+  "t": "Note : Séries",
+  "b": "À retenir : Somme infinie de termes d’une suite. Refaire le QCM avant l’examen.",
+  "d": "10 déc.",
+  "fav": true
+ },
+ {
+  "id": 10,
+  "ch": 10,
+  "t": "Note : Cinématique",
+  "b": "À retenir : Étude du mouvement sans considérer ses causes. Refaire le QCM avant l’examen.",
+  "d": "11 déc.",
+  "fav": false
+ },
+ {
+  "id": 11,
+  "ch": 11,
+  "t": "Note : Forces",
+  "b": "À retenir : Action qui modifie la vitesse ou la forme d’un corps. Refaire le QCM avant l’examen.",
+  "d": "12 déc.",
+  "fav": false
+ },
+ {
+  "id": 12,
+  "ch": 12,
+  "t": "Note : Énergie",
+  "b": "À retenir : Capacité d’un système à produire un travail. Refaire le QCM avant l’examen.",
+  "d": "13 déc.",
+  "fav": false
+ },
+ {
+  "id": 13,
+  "ch": 13,
+  "t": "Note : Quantité de mouvement",
+  "b": "À retenir : Produit de la masse par la vitesse d’un corps. Refaire le QCM avant l’examen.",
+  "d": "14 déc.",
+  "fav": false
+ },
+ {
+  "id": 14,
+  "ch": 14,
+  "t": "Note : Oscillations",
+  "b": "À retenir : Mouvement périodique autour d’une position d’équilibre. Refaire le QCM avant l’examen.",
+  "d": "15 déc.",
+  "fav": false
+ },
+ {
+  "id": 15,
+  "ch": 15,
+  "t": "Note : Atome",
+  "b": "À retenir : Plus petite unité d’un élément, formée d’un noyau et d’électrons. Refaire le QCM avant l’examen.",
+  "d": "16 déc.",
+  "fav": false
+ },
+ {
+  "id": 16,
+  "ch": 16,
+  "t": "Note : Liaisons",
+  "b": "À retenir : Forces qui assemblent des atomes en molécules. Refaire le QCM avant l’examen.",
+  "d": "17 déc.",
+  "fav": false
+ },
+ {
+  "id": 17,
+  "ch": 17,
+  "t": "Note : Mole",
+  "b": "À retenir : Quantité de matière contenant 6,022 × 10²³ entités. Refaire le QCM avant l’examen.",
+  "d": "18 déc.",
+  "fav": false
+ },
+ {
+  "id": 18,
+  "ch": 18,
+  "t": "Note : Acides et bases",
+  "b": "À retenir : Espèces qui donnent ou captent des protons. Refaire le QCM avant l’examen.",
+  "d": "19 déc.",
+  "fav": true
+ },
+ {
+  "id": 19,
+  "ch": 19,
+  "t": "Note : Oxydoréduction",
+  "b": "À retenir : Réaction avec transfert d’électrons entre espèces. Refaire le QCM avant l’examen.",
+  "d": "20 déc.",
+  "fav": false
+ },
+ {
+  "id": 20,
+  "ch": 20,
+  "t": "Note : Cellule",
+  "b": "À retenir : Unité de base de tout être vivant. Refaire le QCM avant l’examen.",
+  "d": "21 déc.",
+  "fav": false
+ },
+ {
+  "id": 21,
+  "ch": 21,
+  "t": "Note : Membrane",
+  "b": "À retenir : Enveloppe qui contrôle les échanges de la cellule. Refaire le QCM avant l’examen.",
+  "d": "22 déc.",
+  "fav": false
+ },
+ {
+  "id": 22,
+  "ch": 22,
+  "t": "Note : Mitochondrie",
+  "b": "À retenir : Organite qui produit l’énergie sous forme d’ATP. Refaire le QCM avant l’examen.",
+  "d": "23 déc.",
+  "fav": false
+ },
+ {
+  "id": 23,
+  "ch": 23,
+  "t": "Note : ADN",
+  "b": "À retenir : Molécule portant l’information génétique. Refaire le QCM avant l’examen.",
+  "d": "24 déc.",
+  "fav": false
+ },
+ {
+  "id": 24,
+  "ch": 24,
+  "t": "Note : Division cellulaire",
+  "b": "À retenir : Processus par lequel une cellule donne deux cellules filles. Refaire le QCM avant l’examen.",
+  "d": "25 déc.",
+  "fav": false
+ },
+ {
+  "id": 25,
+  "ch": 25,
+  "t": "Note : Offre",
+  "b": "À retenir : Quantité qu’un producteur propose à un prix donné. Refaire le QCM avant l’examen.",
+  "d": "26 déc.",
+  "fav": false
+ },
+ {
+  "id": 26,
+  "ch": 26,
+  "t": "Note : Demande",
+  "b": "À retenir : Quantité que les consommateurs achètent à un prix donné. Refaire le QCM avant l’examen.",
+  "d": "27 déc.",
+  "fav": false
+ },
+ {
+  "id": 27,
+  "ch": 27,
+  "t": "Note : Élasticité",
+  "b": "À retenir : Sensibilité de la quantité demandée à une variation du prix. Refaire le QCM avant l’examen.",
+  "d": "28 déc.",
+  "fav": true
+ },
+ {
+  "id": 28,
+  "ch": 28,
+  "t": "Note : Coût marginal",
+  "b": "À retenir : Coût de production d’une unité supplémentaire. Refaire le QCM avant l’examen.",
+  "d": "1 déc.",
+  "fav": false
+ },
+ {
+  "id": 29,
+  "ch": 29,
+  "t": "Note : Marché concurrentiel",
+  "b": "À retenir : Marché où aucun acteur ne fixe seul le prix. Refaire le QCM avant l’examen.",
+  "d": "2 déc.",
+  "fav": false
+ },
+ {
+  "id": 30,
+  "ch": 30,
+  "t": "Note : Personnalité juridique",
+  "b": "À retenir : Aptitude à être titulaire de droits et d’obligations. Refaire le QCM avant l’examen.",
+  "d": "3 déc.",
+  "fav": false
+ },
+ {
+  "id": 31,
+  "ch": 31,
+  "t": "Note : Contrat",
+  "b": "À retenir : Accord de volontés destiné à créer des obligations. Refaire le QCM avant l’examen.",
+  "d": "4 déc.",
+  "fav": false
+ },
+ {
+  "id": 32,
+  "ch": 32,
+  "t": "Note : Responsabilité",
+  "b": "À retenir : Obligation de réparer le dommage causé à autrui. Refaire le QCM avant l’examen.",
+  "d": "5 déc.",
+  "fav": false
+ },
+ {
+  "id": 33,
+  "ch": 33,
+  "t": "Note : Propriété",
+  "b": "À retenir : Droit d’user, de jouir et de disposer d’un bien. Refaire le QCM avant l’examen.",
+  "d": "6 déc.",
+  "fav": false
+ },
+ {
+  "id": 34,
+  "ch": 34,
+  "t": "Note : Prescription",
+  "b": "À retenir : Délai après lequel un droit ne peut plus être exercé. Refaire le QCM avant l’examen.",
+  "d": "7 déc.",
+  "fav": false
+ },
+ {
+  "id": 35,
+  "ch": 35,
+  "t": "Note : Abstract",
+  "b": "À retenir : Résumé court d’un article scientifique. Refaire le QCM avant l’examen.",
+  "d": "8 déc.",
+  "fav": false
+ },
+ {
+  "id": 36,
+  "ch": 36,
+  "t": "Note : Passive voice",
+  "b": "À retenir : Tournure qui met l’action au premier plan, courante en science. Refaire le QCM avant l’examen.",
+  "d": "9 déc.",
+  "fav": true
+ },
+ {
+  "id": 37,
+  "ch": 37,
+  "t": "Note : Linking words",
+  "b": "À retenir : Mots de liaison qui structurent l’argumentation. Refaire le QCM avant l’examen.",
+  "d": "10 déc.",
+  "fav": false
+ },
+ {
+  "id": 38,
+  "ch": 38,
+  "t": "Note : Data description",
+  "b": "À retenir : Vocabulaire pour décrire tendances et chiffres. Refaire le QCM avant l’examen.",
+  "d": "11 déc.",
+  "fav": false
+ },
+ {
+  "id": 39,
+  "ch": 39,
+  "t": "Note : Citations",
+  "b": "À retenir : Références qui attribuent une idée à sa source. Refaire le QCM avant l’examen.",
+  "d": "12 déc.",
+  "fav": false
+ },
+ {
+  "id": 40,
+  "ch": 0,
+  "t": "Note : Variables et types",
+  "b": "À retenir : Case mémoire nommée qui contient une valeur d’un type donné. Refaire le QCM avant l’examen.",
+  "d": "13 déc.",
+  "fav": false
+ },
+ {
+  "id": 41,
+  "ch": 1,
+  "t": "Note : Boucles",
+  "b": "À retenir : Structure qui répète des instructions tant qu’une condition est vraie. Refaire le QCM avant l’examen.",
+  "d": "14 déc.",
+  "fav": false
+ },
+ {
+  "id": 42,
+  "ch": 2,
+  "t": "Note : Tableaux",
+  "b": "À retenir : Suite de valeurs de même type accessibles par leur indice. Refaire le QCM avant l’examen.",
+  "d": "15 déc.",
+  "fav": false
+ },
+ {
+  "id": 43,
+  "ch": 3,
+  "t": "Note : Récursivité",
+  "b": "À retenir : Fonction qui s’appelle elle-même jusqu’à un cas de base. Refaire le QCM avant l’examen.",
+  "d": "16 déc.",
+  "fav": false
+ },
+ {
+  "id": 44,
+  "ch": 4,
+  "t": "Note : Complexité",
+  "b": "À retenir : Mesure du coût d’un algorithme selon la taille des données. Refaire le QCM avant l’examen.",
+  "d": "17 déc.",
+  "fav": false
+ },
+ {
+  "id": 45,
+  "ch": 5,
+  "t": "Note : Limites",
+  "b": "À retenir : Valeur vers laquelle tend une fonction quand x s’approche d’un point. Refaire le QCM avant l’examen.",
+  "d": "18 déc.",
+  "fav": true
+ },
+ {
+  "id": 46,
+  "ch": 6,
+  "t": "Note : Continuité",
+  "b": "À retenir : Propriété d’une fonction dont la courbe se trace sans rupture. Refaire le QCM avant l’examen.",
+  "d": "19 déc.",
+  "fav": false
+ },
+ {
+  "id": 47,
+  "ch": 7,
+  "t": "Note : Dérivées",
+  "b": "À retenir : Taux de variation instantané d’une fonction en un point. Refaire le QCM avant l’examen.",
+  "d": "20 déc.",
+  "fav": false
+ },
+ {
+  "id": 48,
+  "ch": 8,
+  "t": "Note : Intégrales",
+  "b": "À retenir : Aire algébrique sous la courbe d’une fonction. Refaire le QCM avant l’examen.",
+  "d": "21 déc.",
+  "fav": false
+ },
+ {
+  "id": 49,
+  "ch": 9,
+  "t": "Note : Séries",
+  "b": "À retenir : Somme infinie de termes d’une suite. Refaire le QCM avant l’examen.",
+  "d": "22 déc.",
+  "fav": false
+ }
+]

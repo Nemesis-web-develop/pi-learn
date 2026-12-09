@@ -1,0 +1,5 @@
+/* Pi-Learn – animations */
+.screen{animation:in .25s ease}@keyframes in{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@keyframes pop{from{opacity:0}}
+[data-motion=off] *{animation:none!important;transition:none!important}

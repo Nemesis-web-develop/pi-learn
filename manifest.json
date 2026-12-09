@@ -1,0 +1,43 @@
+{
+ "name": "Pi-Learn",
+ "short_name": "Pi-Learn",
+ "description": "Plateforme de révision universitaire, bilingue et hors ligne.",
+ "start_url": "./index.html",
+ "id": "./",
+ "scope": "./",
+ "categories": ["education"],
+ "display": "standalone",
+ "background_color": "#f7f8fa",
+ "theme_color": "#2457c5",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Révision express",
+   "url": "pages/revision.html"
+  },
+  {
+   "name": "Flashcards",
+   "url": "pages/flashcards.html"
+  },
+  {
+   "name": "QCM",
+   "url": "pages/qcm.html"
+  },
+  {
+   "name": "Coach IA",
+   "url": "pages/coach-ia.html"
+  }
+ ]
+}

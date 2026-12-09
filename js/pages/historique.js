@@ -1,0 +1,2 @@
+/* Pi-Learn – écran « historique » */
+V.history=()=>`<h1>Historique</h1><h2>Cours récents</h2>${HIST.courses.map(i=>chRow(CH[i])).join("")}<h2>QCM récents</h2>${HIST.qcm.map(([i,s,t,d])=>`<div class="card row" ${lk("#/quiz/"+i)}><div class="fx"><b>${esc(CH[i].t)}</b><div class="mu">${d}</div></div><span class="t ${s===t?"g":"o"}">${s}/${t}</span></div>`).join("")}<h2>Notes récentes</h2>${N.slice(0,4).map(noteRow).join("")}`;

@@ -1,0 +1,4 @@
+/* Pi-Learn – écran « ue » */
+V.ues=()=>`<h1>Mes UE</h1><p class="mu">${UES.length} unités d’enseignement</p><div class="grid" style="margin-top:.8rem">${UES.map((u,i)=>{const p=Math.round(CH.filter(c=>c.ue===i).reduce((a,c)=>a+c.pg,0)/5);return `<div class="card" ${lk("#/ue/"+i)}><div class="row"><div class="ic" style="background:${u[3]}22">${u[4]}</div><div class="fx"><b>${u[1]}</b><div class="mu">${u[0]}</div></div></div><p class="mu" style="margin:.6rem 0">${u[2]}</p><div class="mu">5 chapitres – ${p} %</div>${bar(p,u[3])}<button class="btn" style="width:100%;margin-top:.4rem">Ouvrir</button></div>`}).join("")}</div>`;
+
+V.ue=i=>{const u=UES[i];return `${back("#/ues","Mes UE")}<div class="row"><div class="ic" style="background:${u[3]}22">${u[4]}</div><div><h1>${u[1]}</h1><div class="mu">${u[0]} – ${u[2]}</div></div></div><h2>Chapitres</h2>${CH.filter(c=>c.ue===i).map(chRow).join("")}`};

@@ -1,0 +1,6 @@
+/* Pi-Learn – layout */
+#app{display:flex;min-height:100vh}
+.wrap{flex:1;min-width:0}
+main{padding:0 1rem 6rem;max-width:960px;margin:0 auto}
+.row{display:flex;align-items:center;gap:.8rem}.g8{gap:.5rem;flex-wrap:wrap;margin:.5rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.7rem}.grid .card{margin:0}

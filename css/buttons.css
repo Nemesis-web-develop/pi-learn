@@ -1,0 +1,9 @@
+/* Pi-Learn – buttons */
+.btn{background:var(--p);color:#fff;border:0;border-radius:8px;padding:.7rem 1.1rem;font-weight:600;cursor:pointer;min-height:44px}
+.btn.s{background:var(--ps);color:var(--p)}.btn.d{background:var(--r);color:#fff}
+.ib{background:none;border:0;font-size:1.3rem;cursor:pointer;min-width:40px;min-height:40px}
+.back{background:none;border:0;color:var(--p);font-weight:600;cursor:pointer;padding:.3rem 0;margin-bottom:.4rem}
+.op{display:block;width:100%;text-align:left;padding:.8rem 1rem;border:1.5px solid var(--ln);border-radius:8px;background:var(--sf);margin:.4rem 0;cursor:pointer}
+.op.ok{border-color:var(--g);background:#dff5ec;color:#0c5b3d}.op.ko{border-color:var(--r);background:#fde4e5;color:#8c1d21}
+.tabs{display:flex;gap:.4rem;overflow-x:auto;margin:.6rem 0;padding-bottom:.3rem}.tabs button{border:1px solid var(--ln);background:var(--sf);border-radius:6px;padding:.4rem .9rem;cursor:pointer;white-space:nowrap}.tabs .on{background:var(--p);color:#fff;border-color:var(--p)}
+.sw{width:46px;height:26px;border-radius:99px;border:0;background:var(--ln);position:relative;cursor:pointer;flex:none}.sw:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}.sw.on{background:var(--p)}.sw.on:after{left:23px}

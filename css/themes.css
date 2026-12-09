@@ -1,0 +1,7 @@
+/* Pi-Learn – themes */
+[data-theme=dark]{--p:#8fb0ff;--ps:#1d2740;--bg:#12161e;--sf:#1a2029;--tx:#e8ecf3;--mu:#98a2b3;--ln:#2b3442;color-scheme:dark}
+[data-theme=dark] .btn{color:#12161e}
+[data-theme=dark] .msg.u,[data-theme=dark] .cal .sel{color:#12161e}
+
+[data-theme=dark]{--hl:#3a3412}
+[data-theme=dark] .box.v{color:#f4ecc0}

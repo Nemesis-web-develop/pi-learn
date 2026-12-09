@@ -1,0 +1,15 @@
+/* Pi-Learn – cards */
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:1rem;margin-bottom:.7rem}
+.card[data-go]{cursor:pointer}
+.big{font-size:2rem;font-weight:800;color:var(--p)}
+.bar{height:8px;background:var(--ps);border-radius:99px;overflow:hidden;margin:.4rem 0}.bar i{display:block;height:100%;border-radius:99px}
+.ic{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;font-size:1.4rem;flex:none}
+.t{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75rem;font-weight:600;background:var(--ps);color:var(--p);white-space:nowrap}
+.t.g{background:#dff5ec;color:#12754f}.t.o{background:#fdeed6;color:#9a5b05}.t.r{background:#fde4e5;color:#b3262b}.t.n{background:var(--ln);color:var(--mu)}
+.box{border-left:4px solid var(--o);background:#fdeed6;color:#5c3700;border-radius:8px;padding:.8rem 1rem;margin:.8rem 0}
+.box.v{border-color:var(--p);background:var(--ps);color:var(--tx)}
+code{display:block;background:var(--ps);border-radius:8px;padding:.8rem;margin:.6rem 0;font-size:1.1rem}
+
+.box{border-left:4px solid var(--p);background:var(--ps);color:var(--tx)}
+.box.v{border-left-color:#d4a800;background:var(--hl);color:#2b2400}
+.card{border-color:var(--ln)}

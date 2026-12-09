@@ -1,0 +1,102 @@
+[
+ {
+  "icone": "🔥",
+  "nom": "Série de 7 jours",
+  "obtenu": true
+ },
+ {
+  "icone": "🎯",
+  "nom": "QCM parfait",
+  "obtenu": true
+ },
+ {
+  "icone": "📚",
+  "nom": "10 chapitres",
+  "obtenu": true
+ },
+ {
+  "icone": "🏆",
+  "nom": "UE terminée",
+  "obtenu": true
+ },
+ {
+  "icone": "🌙",
+  "nom": "Révision de nuit",
+  "obtenu": false
+ },
+ {
+  "icone": "⚡",
+  "nom": "5 révisions express",
+  "obtenu": false
+ },
+ {
+  "icone": "🧠",
+  "nom": "100 flashcards",
+  "obtenu": true
+ },
+ {
+  "icone": "📝",
+  "nom": "10 notes",
+  "obtenu": true
+ },
+ {
+  "icone": "🎧",
+  "nom": "Écoute 1 h",
+  "obtenu": false
+ },
+ {
+  "icone": "🗓",
+  "nom": "Série de 30 jours",
+  "obtenu": false
+ },
+ {
+  "icone": "🥇",
+  "nom": "Top 10",
+  "obtenu": false
+ },
+ {
+  "icone": "🚀",
+  "nom": "Premier examen blanc",
+  "obtenu": false
+ },
+ {
+  "icone": "💡",
+  "nom": "Question à l’IA",
+  "obtenu": true
+ },
+ {
+  "icone": "⭐",
+  "nom": "10 favoris",
+  "obtenu": false
+ },
+ {
+  "icone": "📈",
+  "nom": "Progression 50 %",
+  "obtenu": false
+ },
+ {
+  "icone": "🎓",
+  "nom": "Niveau 5",
+  "obtenu": false
+ },
+ {
+  "icone": "🤝",
+  "nom": "Entraide",
+  "obtenu": false
+ },
+ {
+  "icone": "🔍",
+  "nom": "50 recherches",
+  "obtenu": true
+ },
+ {
+  "icone": "🧩",
+  "nom": "Toutes les UE ouvertes",
+  "obtenu": true
+ },
+ {
+  "icone": "💎",
+  "nom": "Niveau 10",
+  "obtenu": false
+ }
+]

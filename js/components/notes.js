@@ -1,0 +1,5 @@
+/* Pi-Learn – composants de notes : ligne, formulaire, liste filtrée */
+const noteRow=n=>`<div class="card"><div class="row"><b class="fx">${esc(n.t)}</b><button class="ib" style="color:var(--o)" data-a="favn" data-id="${n.id}" aria-label="Favori">${n.fav?"★":"☆"}</button></div><p class="mu">${esc(n.b)}</p><div class="row g8"><span class="mu">${n.d}</span><button class="btn s" data-a="ned" data-id="${n.id}">Modifier</button><button class="btn d" data-a="nd" data-id="${n.id}">Supprimer</button></div></div>`;
+const noteEditor=e=>`<div class="card"><input id="nt" placeholder="Titre" value="${esc(e.t)}" aria-label="Titre"><textarea id="nb" rows="4" style="margin:.5rem 0" aria-label="Contenu">${esc(e.b)}</textarea><div class="row g8"><button class="btn" data-a="ns">Enregistrer</button><button class="btn s" data-a="nc">Annuler</button></div></div>`;
+// Liste de notes filtrée (recherche + chapitre éventuel)
+const nList=()=>{const q=(X.nq||"").toLowerCase(),l=N.filter(n=>(cur.a===undefined||n.ch===cur.a)&&(n.t+n.b).toLowerCase().includes(q));return l.map(noteRow).join("")||empty("Aucune note trouvée.")};

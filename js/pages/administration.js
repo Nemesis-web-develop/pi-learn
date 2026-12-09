@@ -1,0 +1,6 @@
+/* Pi-Learn – écran « administration » */
+V.admin=()=>{
+ const T={UE:[["Code","Nom","Chapitres"],UES.map(u=>[u[0],u[1],5])],Chapitres:[["Titre","UE","Durée"],CH.map(c=>[c.t,UES[c.ue][0],c.min+" min"])],Cours:[["Titre","Statut","Difficulté"],CH.map(c=>[c.t,st(c)[0],dots(c.df)])],QCM:[["Question","Chapitre"],QCM.map(q=>[q.q,CH[q.ch].t])],Flashcards:[["Recto","Chapitre"],FC.map(f=>[f.f,CH[f.ch].t])],Audio:[["Chapitre","Durée","Voix"],CH.filter(c=>c.au).map(c=>[c.t,Math.round(c.min*.7)+" min",c.id%2?"Amina":"Paul"])],Utilisateurs:[["Nom","Rôle","XP"],USERS],Statistiques:[["Indicateur","Valeur"],[["Utilisateurs actifs","1 248"],["QCM passés","8 530"],["Taux de réussite","78 %"],["Chapitres lus","24 910"]]]};
+ const tab=X.tab||"UE",[h,r]=T[tab];
+ return `<h1>Administration</h1><div class="tabs">${Object.keys(T).map(k=>`<button class="${k===tab?"on":""}" data-a="tab" data-k="${k}">${k}</button>`).join("")}</div>
+ <div class="card"><div class="row"><b class="fx">${tab} (${r.length})</b><button class="btn" data-a="add">＋ Ajouter</button></div><div class="sc"><table><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr>${r.slice(0,8).map(x=>`<tr>${x.map(y=>`<td>${esc(y)}</td>`).join("")}</tr>`).join("")}</table></div>${r.length>8?`<p class="mu" style="margin-top:.5rem">${r.length-8} autres lignes…</p>`:""}</div>`};

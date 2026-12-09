@@ -1,0 +1,1102 @@
+[
+ {
+  "ch": 0,
+  "q": "Que désigne « Variables et types » ?",
+  "o": [
+   "Case mémoire nommée qui contient une valeur d’un type donné.",
+   "Taux de variation instantané d’une fonction en un point.",
+   "Réaction avec transfert d’électrons entre espèces."
+  ],
+  "a": 0,
+  "e": "« Variables et types » : Case mémoire nommée qui contient une valeur d’un type donné."
+ },
+ {
+  "ch": 0,
+  "q": "Quelle notion correspond à : « Case mémoire nommée qui contient une valeur d’un type donné. » ?",
+  "o": [
+   "Forces",
+   "Variables et types",
+   "ADN"
+  ],
+  "a": 1,
+  "e": "« Variables et types » : Case mémoire nommée qui contient une valeur d’un type donné."
+ },
+ {
+  "ch": 0,
+  "q": "Dans quelle UE étudie-t-on « Variables et types » ?",
+  "o": [
+   "Analyse",
+   "Chimie générale",
+   "Algorithmique"
+  ],
+  "a": 2,
+  "e": "« Variables et types » : Case mémoire nommée qui contient une valeur d’un type donné."
+ },
+ {
+  "ch": 1,
+  "q": "Que désigne « Boucles » ?",
+  "o": [
+   "Aire algébrique sous la courbe d’une fonction.",
+   "Structure qui répète des instructions tant qu’une condition est vraie.",
+   "Unité de base de tout être vivant."
+  ],
+  "a": 1,
+  "e": "« Boucles » : Structure qui répète des instructions tant qu’une condition est vraie."
+ },
+ {
+  "ch": 1,
+  "q": "Quelle notion correspond à : « Structure qui répète des instructions tant qu’une condition est vraie. » ?",
+  "o": [
+   "Énergie",
+   "Division cellulaire",
+   "Boucles"
+  ],
+  "a": 2,
+  "e": "« Boucles » : Structure qui répète des instructions tant qu’une condition est vraie."
+ },
+ {
+  "ch": 2,
+  "q": "Que désigne « Tableaux » ?",
+  "o": [
+   "Somme infinie de termes d’une suite.",
+   "Enveloppe qui contrôle les échanges de la cellule.",
+   "Suite de valeurs de même type accessibles par leur indice."
+  ],
+  "a": 2,
+  "e": "« Tableaux » : Suite de valeurs de même type accessibles par leur indice."
+ },
+ {
+  "ch": 2,
+  "q": "Quelle notion correspond à : « Suite de valeurs de même type accessibles par leur indice. » ?",
+  "o": [
+   "Tableaux",
+   "Quantité de mouvement",
+   "Offre"
+  ],
+  "a": 0,
+  "e": "« Tableaux » : Suite de valeurs de même type accessibles par leur indice."
+ },
+ {
+  "ch": 2,
+  "q": "Dans quelle UE étudie-t-on « Tableaux » ?",
+  "o": [
+   "Analyse",
+   "Algorithmique",
+   "Chimie générale"
+  ],
+  "a": 1,
+  "e": "« Tableaux » : Suite de valeurs de même type accessibles par leur indice."
+ },
+ {
+  "ch": 3,
+  "q": "Que désigne « Récursivité » ?",
+  "o": [
+   "Fonction qui s’appelle elle-même jusqu’à un cas de base.",
+   "Étude du mouvement sans considérer ses causes.",
+   "Organite qui produit l’énergie sous forme d’ATP."
+  ],
+  "a": 0,
+  "e": "« Récursivité » : Fonction qui s’appelle elle-même jusqu’à un cas de base."
+ },
+ {
+  "ch": 3,
+  "q": "Quelle notion correspond à : « Fonction qui s’appelle elle-même jusqu’à un cas de base. » ?",
+  "o": [
+   "Oscillations",
+   "Récursivité",
+   "Demande"
+  ],
+  "a": 1,
+  "e": "« Récursivité » : Fonction qui s’appelle elle-même jusqu’à un cas de base."
+ },
+ {
+  "ch": 4,
+  "q": "Que désigne « Complexité » ?",
+  "o": [
+   "Action qui modifie la vitesse ou la forme d’un corps.",
+   "Mesure du coût d’un algorithme selon la taille des données.",
+   "Molécule portant l’information génétique."
+  ],
+  "a": 1,
+  "e": "« Complexité » : Mesure du coût d’un algorithme selon la taille des données."
+ },
+ {
+  "ch": 4,
+  "q": "Quelle notion correspond à : « Mesure du coût d’un algorithme selon la taille des données. » ?",
+  "o": [
+   "Atome",
+   "Élasticité",
+   "Complexité"
+  ],
+  "a": 2,
+  "e": "« Complexité » : Mesure du coût d’un algorithme selon la taille des données."
+ },
+ {
+  "ch": 4,
+  "q": "Dans quelle UE étudie-t-on « Complexité » ?",
+  "o": [
+   "Algorithmique",
+   "Analyse",
+   "Chimie générale"
+  ],
+  "a": 0,
+  "e": "« Complexité » : Mesure du coût d’un algorithme selon la taille des données."
+ },
+ {
+  "ch": 5,
+  "q": "Que désigne « Limites » ?",
+  "o": [
+   "Capacité d’un système à produire un travail.",
+   "Processus par lequel une cellule donne deux cellules filles.",
+   "Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+  ],
+  "a": 2,
+  "e": "« Limites » : Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+ },
+ {
+  "ch": 5,
+  "q": "Quelle notion correspond à : « Valeur vers laquelle tend une fonction quand x s’approche d’un point. » ?",
+  "o": [
+   "Limites",
+   "Liaisons",
+   "Coût marginal"
+  ],
+  "a": 0,
+  "e": "« Limites » : Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+ },
+ {
+  "ch": 6,
+  "q": "Que désigne « Continuité » ?",
+  "o": [
+   "Propriété d’une fonction dont la courbe se trace sans rupture.",
+   "Produit de la masse par la vitesse d’un corps.",
+   "Quantité qu’un producteur propose à un prix donné."
+  ],
+  "a": 0,
+  "e": "« Continuité » : Propriété d’une fonction dont la courbe se trace sans rupture."
+ },
+ {
+  "ch": 6,
+  "q": "Quelle notion correspond à : « Propriété d’une fonction dont la courbe se trace sans rupture. » ?",
+  "o": [
+   "Mole",
+   "Continuité",
+   "Marché concurrentiel"
+  ],
+  "a": 1,
+  "e": "« Continuité » : Propriété d’une fonction dont la courbe se trace sans rupture."
+ },
+ {
+  "ch": 6,
+  "q": "Dans quelle UE étudie-t-on « Continuité » ?",
+  "o": [
+   "Mécanique",
+   "Biologie cellulaire",
+   "Analyse"
+  ],
+  "a": 2,
+  "e": "« Continuité » : Propriété d’une fonction dont la courbe se trace sans rupture."
+ },
+ {
+  "ch": 7,
+  "q": "Que désigne « Dérivées » ?",
+  "o": [
+   "Mouvement périodique autour d’une position d’équilibre.",
+   "Taux de variation instantané d’une fonction en un point.",
+   "Quantité que les consommateurs achètent à un prix donné."
+  ],
+  "a": 1,
+  "e": "« Dérivées » : Taux de variation instantané d’une fonction en un point."
+ },
+ {
+  "ch": 7,
+  "q": "Quelle notion correspond à : « Taux de variation instantané d’une fonction en un point. » ?",
+  "o": [
+   "Acides et bases",
+   "Personnalité juridique",
+   "Dérivées"
+  ],
+  "a": 2,
+  "e": "« Dérivées » : Taux de variation instantané d’une fonction en un point."
+ },
+ {
+  "ch": 8,
+  "q": "Que désigne « Intégrales » ?",
+  "o": [
+   "Plus petite unité d’un élément, formée d’un noyau et d’électrons.",
+   "Sensibilité de la quantité demandée à une variation du prix.",
+   "Aire algébrique sous la courbe d’une fonction."
+  ],
+  "a": 2,
+  "e": "« Intégrales » : Aire algébrique sous la courbe d’une fonction."
+ },
+ {
+  "ch": 8,
+  "q": "Quelle notion correspond à : « Aire algébrique sous la courbe d’une fonction. » ?",
+  "o": [
+   "Intégrales",
+   "Oxydoréduction",
+   "Contrat"
+  ],
+  "a": 0,
+  "e": "« Intégrales » : Aire algébrique sous la courbe d’une fonction."
+ },
+ {
+  "ch": 8,
+  "q": "Dans quelle UE étudie-t-on « Intégrales » ?",
+  "o": [
+   "Mécanique",
+   "Analyse",
+   "Biologie cellulaire"
+  ],
+  "a": 1,
+  "e": "« Intégrales » : Aire algébrique sous la courbe d’une fonction."
+ },
+ {
+  "ch": 9,
+  "q": "Que désigne « Séries » ?",
+  "o": [
+   "Somme infinie de termes d’une suite.",
+   "Forces qui assemblent des atomes en molécules.",
+   "Coût de production d’une unité supplémentaire."
+  ],
+  "a": 0,
+  "e": "« Séries » : Somme infinie de termes d’une suite."
+ },
+ {
+  "ch": 9,
+  "q": "Quelle notion correspond à : « Somme infinie de termes d’une suite. » ?",
+  "o": [
+   "Cellule",
+   "Séries",
+   "Responsabilité"
+  ],
+  "a": 1,
+  "e": "« Séries » : Somme infinie de termes d’une suite."
+ },
+ {
+  "ch": 10,
+  "q": "Que désigne « Cinématique » ?",
+  "o": [
+   "Quantité de matière contenant 6,022 × 10²³ entités.",
+   "Étude du mouvement sans considérer ses causes.",
+   "Marché où aucun acteur ne fixe seul le prix."
+  ],
+  "a": 1,
+  "e": "« Cinématique » : Étude du mouvement sans considérer ses causes."
+ },
+ {
+  "ch": 10,
+  "q": "Quelle notion correspond à : « Étude du mouvement sans considérer ses causes. » ?",
+  "o": [
+   "Membrane",
+   "Propriété",
+   "Cinématique"
+  ],
+  "a": 2,
+  "e": "« Cinématique » : Étude du mouvement sans considérer ses causes."
+ },
+ {
+  "ch": 10,
+  "q": "Dans quelle UE étudie-t-on « Cinématique » ?",
+  "o": [
+   "Mécanique",
+   "Chimie générale",
+   "Microéconomie"
+  ],
+  "a": 0,
+  "e": "« Cinématique » : Étude du mouvement sans considérer ses causes."
+ },
+ {
+  "ch": 11,
+  "q": "Que désigne « Forces » ?",
+  "o": [
+   "Espèces qui donnent ou captent des protons.",
+   "Aptitude à être titulaire de droits et d’obligations.",
+   "Action qui modifie la vitesse ou la forme d’un corps."
+  ],
+  "a": 2,
+  "e": "« Forces » : Action qui modifie la vitesse ou la forme d’un corps."
+ },
+ {
+  "ch": 11,
+  "q": "Quelle notion correspond à : « Action qui modifie la vitesse ou la forme d’un corps. » ?",
+  "o": [
+   "Forces",
+   "Mitochondrie",
+   "Prescription"
+  ],
+  "a": 0,
+  "e": "« Forces » : Action qui modifie la vitesse ou la forme d’un corps."
+ },
+ {
+  "ch": 12,
+  "q": "Que désigne « Énergie » ?",
+  "o": [
+   "Capacité d’un système à produire un travail.",
+   "Réaction avec transfert d’électrons entre espèces.",
+   "Accord de volontés destiné à créer des obligations."
+  ],
+  "a": 0,
+  "e": "« Énergie » : Capacité d’un système à produire un travail."
+ },
+ {
+  "ch": 12,
+  "q": "Quelle notion correspond à : « Capacité d’un système à produire un travail. » ?",
+  "o": [
+   "ADN",
+   "Énergie",
+   "Abstract"
+  ],
+  "a": 1,
+  "e": "« Énergie » : Capacité d’un système à produire un travail."
+ },
+ {
+  "ch": 12,
+  "q": "Dans quelle UE étudie-t-on « Énergie » ?",
+  "o": [
+   "Chimie générale",
+   "Microéconomie",
+   "Mécanique"
+  ],
+  "a": 2,
+  "e": "« Énergie » : Capacité d’un système à produire un travail."
+ },
+ {
+  "ch": 13,
+  "q": "Que désigne « Quantité de mouvement » ?",
+  "o": [
+   "Unité de base de tout être vivant.",
+   "Produit de la masse par la vitesse d’un corps.",
+   "Obligation de réparer le dommage causé à autrui."
+  ],
+  "a": 1,
+  "e": "« Quantité de mouvement » : Produit de la masse par la vitesse d’un corps."
+ },
+ {
+  "ch": 13,
+  "q": "Quelle notion correspond à : « Produit de la masse par la vitesse d’un corps. » ?",
+  "o": [
+   "Division cellulaire",
+   "Passive voice",
+   "Quantité de mouvement"
+  ],
+  "a": 2,
+  "e": "« Quantité de mouvement » : Produit de la masse par la vitesse d’un corps."
+ },
+ {
+  "ch": 14,
+  "q": "Que désigne « Oscillations » ?",
+  "o": [
+   "Enveloppe qui contrôle les échanges de la cellule.",
+   "Droit d’user, de jouir et de disposer d’un bien.",
+   "Mouvement périodique autour d’une position d’équilibre."
+  ],
+  "a": 2,
+  "e": "« Oscillations » : Mouvement périodique autour d’une position d’équilibre."
+ },
+ {
+  "ch": 14,
+  "q": "Quelle notion correspond à : « Mouvement périodique autour d’une position d’équilibre. » ?",
+  "o": [
+   "Oscillations",
+   "Offre",
+   "Linking words"
+  ],
+  "a": 0,
+  "e": "« Oscillations » : Mouvement périodique autour d’une position d’équilibre."
+ },
+ {
+  "ch": 14,
+  "q": "Dans quelle UE étudie-t-on « Oscillations » ?",
+  "o": [
+   "Chimie générale",
+   "Mécanique",
+   "Microéconomie"
+  ],
+  "a": 1,
+  "e": "« Oscillations » : Mouvement périodique autour d’une position d’équilibre."
+ },
+ {
+  "ch": 15,
+  "q": "Que désigne « Atome » ?",
+  "o": [
+   "Plus petite unité d’un élément, formée d’un noyau et d’électrons.",
+   "Organite qui produit l’énergie sous forme d’ATP.",
+   "Délai après lequel un droit ne peut plus être exercé."
+  ],
+  "a": 0,
+  "e": "« Atome » : Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+ },
+ {
+  "ch": 15,
+  "q": "Quelle notion correspond à : « Plus petite unité d’un élément, formée d’un noyau et d’électrons. » ?",
+  "o": [
+   "Demande",
+   "Atome",
+   "Data description"
+  ],
+  "a": 1,
+  "e": "« Atome » : Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+ },
+ {
+  "ch": 16,
+  "q": "Que désigne « Liaisons » ?",
+  "o": [
+   "Molécule portant l’information génétique.",
+   "Forces qui assemblent des atomes en molécules.",
+   "Résumé court d’un article scientifique."
+  ],
+  "a": 1,
+  "e": "« Liaisons » : Forces qui assemblent des atomes en molécules."
+ },
+ {
+  "ch": 16,
+  "q": "Quelle notion correspond à : « Forces qui assemblent des atomes en molécules. » ?",
+  "o": [
+   "Élasticité",
+   "Citations",
+   "Liaisons"
+  ],
+  "a": 2,
+  "e": "« Liaisons » : Forces qui assemblent des atomes en molécules."
+ },
+ {
+  "ch": 16,
+  "q": "Dans quelle UE étudie-t-on « Liaisons » ?",
+  "o": [
+   "Chimie générale",
+   "Biologie cellulaire",
+   "Droit civil"
+  ],
+  "a": 0,
+  "e": "« Liaisons » : Forces qui assemblent des atomes en molécules."
+ },
+ {
+  "ch": 17,
+  "q": "Que désigne « Mole » ?",
+  "o": [
+   "Processus par lequel une cellule donne deux cellules filles.",
+   "Tournure qui met l’action au premier plan, courante en science.",
+   "Quantité de matière contenant 6,022 × 10²³ entités."
+  ],
+  "a": 2,
+  "e": "« Mole » : Quantité de matière contenant 6,022 × 10²³ entités."
+ },
+ {
+  "ch": 17,
+  "q": "Quelle notion correspond à : « Quantité de matière contenant 6,022 × 10²³ entités. » ?",
+  "o": [
+   "Mole",
+   "Coût marginal",
+   "Variables et types"
+  ],
+  "a": 0,
+  "e": "« Mole » : Quantité de matière contenant 6,022 × 10²³ entités."
+ },
+ {
+  "ch": 18,
+  "q": "Que désigne « Acides et bases » ?",
+  "o": [
+   "Espèces qui donnent ou captent des protons.",
+   "Quantité qu’un producteur propose à un prix donné.",
+   "Mots de liaison qui structurent l’argumentation."
+  ],
+  "a": 0,
+  "e": "« Acides et bases » : Espèces qui donnent ou captent des protons."
+ },
+ {
+  "ch": 18,
+  "q": "Quelle notion correspond à : « Espèces qui donnent ou captent des protons. » ?",
+  "o": [
+   "Marché concurrentiel",
+   "Acides et bases",
+   "Boucles"
+  ],
+  "a": 1,
+  "e": "« Acides et bases » : Espèces qui donnent ou captent des protons."
+ },
+ {
+  "ch": 18,
+  "q": "Dans quelle UE étudie-t-on « Acides et bases » ?",
+  "o": [
+   "Biologie cellulaire",
+   "Droit civil",
+   "Chimie générale"
+  ],
+  "a": 2,
+  "e": "« Acides et bases » : Espèces qui donnent ou captent des protons."
+ },
+ {
+  "ch": 19,
+  "q": "Que désigne « Oxydoréduction » ?",
+  "o": [
+   "Quantité que les consommateurs achètent à un prix donné.",
+   "Réaction avec transfert d’électrons entre espèces.",
+   "Vocabulaire pour décrire tendances et chiffres."
+  ],
+  "a": 1,
+  "e": "« Oxydoréduction » : Réaction avec transfert d’électrons entre espèces."
+ },
+ {
+  "ch": 19,
+  "q": "Quelle notion correspond à : « Réaction avec transfert d’électrons entre espèces. » ?",
+  "o": [
+   "Personnalité juridique",
+   "Tableaux",
+   "Oxydoréduction"
+  ],
+  "a": 2,
+  "e": "« Oxydoréduction » : Réaction avec transfert d’électrons entre espèces."
+ },
+ {
+  "ch": 20,
+  "q": "Que désigne « Cellule » ?",
+  "o": [
+   "Sensibilité de la quantité demandée à une variation du prix.",
+   "Références qui attribuent une idée à sa source.",
+   "Unité de base de tout être vivant."
+  ],
+  "a": 2,
+  "e": "« Cellule » : Unité de base de tout être vivant."
+ },
+ {
+  "ch": 20,
+  "q": "Quelle notion correspond à : « Unité de base de tout être vivant. » ?",
+  "o": [
+   "Cellule",
+   "Contrat",
+   "Récursivité"
+  ],
+  "a": 0,
+  "e": "« Cellule » : Unité de base de tout être vivant."
+ },
+ {
+  "ch": 20,
+  "q": "Dans quelle UE étudie-t-on « Cellule » ?",
+  "o": [
+   "Microéconomie",
+   "Biologie cellulaire",
+   "Anglais scientifique"
+  ],
+  "a": 1,
+  "e": "« Cellule » : Unité de base de tout être vivant."
+ },
+ {
+  "ch": 21,
+  "q": "Que désigne « Membrane » ?",
+  "o": [
+   "Enveloppe qui contrôle les échanges de la cellule.",
+   "Coût de production d’une unité supplémentaire.",
+   "Case mémoire nommée qui contient une valeur d’un type donné."
+  ],
+  "a": 0,
+  "e": "« Membrane » : Enveloppe qui contrôle les échanges de la cellule."
+ },
+ {
+  "ch": 21,
+  "q": "Quelle notion correspond à : « Enveloppe qui contrôle les échanges de la cellule. » ?",
+  "o": [
+   "Responsabilité",
+   "Membrane",
+   "Complexité"
+  ],
+  "a": 1,
+  "e": "« Membrane » : Enveloppe qui contrôle les échanges de la cellule."
+ },
+ {
+  "ch": 22,
+  "q": "Que désigne « Mitochondrie » ?",
+  "o": [
+   "Marché où aucun acteur ne fixe seul le prix.",
+   "Organite qui produit l’énergie sous forme d’ATP.",
+   "Structure qui répète des instructions tant qu’une condition est vraie."
+  ],
+  "a": 1,
+  "e": "« Mitochondrie » : Organite qui produit l’énergie sous forme d’ATP."
+ },
+ {
+  "ch": 22,
+  "q": "Quelle notion correspond à : « Organite qui produit l’énergie sous forme d’ATP. » ?",
+  "o": [
+   "Propriété",
+   "Limites",
+   "Mitochondrie"
+  ],
+  "a": 2,
+  "e": "« Mitochondrie » : Organite qui produit l’énergie sous forme d’ATP."
+ },
+ {
+  "ch": 22,
+  "q": "Dans quelle UE étudie-t-on « Mitochondrie » ?",
+  "o": [
+   "Biologie cellulaire",
+   "Microéconomie",
+   "Anglais scientifique"
+  ],
+  "a": 0,
+  "e": "« Mitochondrie » : Organite qui produit l’énergie sous forme d’ATP."
+ },
+ {
+  "ch": 23,
+  "q": "Que désigne « ADN » ?",
+  "o": [
+   "Aptitude à être titulaire de droits et d’obligations.",
+   "Suite de valeurs de même type accessibles par leur indice.",
+   "Molécule portant l’information génétique."
+  ],
+  "a": 2,
+  "e": "« ADN » : Molécule portant l’information génétique."
+ },
+ {
+  "ch": 23,
+  "q": "Quelle notion correspond à : « Molécule portant l’information génétique. » ?",
+  "o": [
+   "ADN",
+   "Prescription",
+   "Continuité"
+  ],
+  "a": 0,
+  "e": "« ADN » : Molécule portant l’information génétique."
+ },
+ {
+  "ch": 24,
+  "q": "Que désigne « Division cellulaire » ?",
+  "o": [
+   "Processus par lequel une cellule donne deux cellules filles.",
+   "Accord de volontés destiné à créer des obligations.",
+   "Fonction qui s’appelle elle-même jusqu’à un cas de base."
+  ],
+  "a": 0,
+  "e": "« Division cellulaire » : Processus par lequel une cellule donne deux cellules filles."
+ },
+ {
+  "ch": 24,
+  "q": "Quelle notion correspond à : « Processus par lequel une cellule donne deux cellules filles. » ?",
+  "o": [
+   "Abstract",
+   "Division cellulaire",
+   "Dérivées"
+  ],
+  "a": 1,
+  "e": "« Division cellulaire » : Processus par lequel une cellule donne deux cellules filles."
+ },
+ {
+  "ch": 24,
+  "q": "Dans quelle UE étudie-t-on « Division cellulaire » ?",
+  "o": [
+   "Microéconomie",
+   "Anglais scientifique",
+   "Biologie cellulaire"
+  ],
+  "a": 2,
+  "e": "« Division cellulaire » : Processus par lequel une cellule donne deux cellules filles."
+ },
+ {
+  "ch": 25,
+  "q": "Que désigne « Offre » ?",
+  "o": [
+   "Obligation de réparer le dommage causé à autrui.",
+   "Quantité qu’un producteur propose à un prix donné.",
+   "Mesure du coût d’un algorithme selon la taille des données."
+  ],
+  "a": 1,
+  "e": "« Offre » : Quantité qu’un producteur propose à un prix donné."
+ },
+ {
+  "ch": 25,
+  "q": "Quelle notion correspond à : « Quantité qu’un producteur propose à un prix donné. » ?",
+  "o": [
+   "Passive voice",
+   "Intégrales",
+   "Offre"
+  ],
+  "a": 2,
+  "e": "« Offre » : Quantité qu’un producteur propose à un prix donné."
+ },
+ {
+  "ch": 26,
+  "q": "Que désigne « Demande » ?",
+  "o": [
+   "Droit d’user, de jouir et de disposer d’un bien.",
+   "Valeur vers laquelle tend une fonction quand x s’approche d’un point.",
+   "Quantité que les consommateurs achètent à un prix donné."
+  ],
+  "a": 2,
+  "e": "« Demande » : Quantité que les consommateurs achètent à un prix donné."
+ },
+ {
+  "ch": 26,
+  "q": "Quelle notion correspond à : « Quantité que les consommateurs achètent à un prix donné. » ?",
+  "o": [
+   "Demande",
+   "Linking words",
+   "Séries"
+  ],
+  "a": 0,
+  "e": "« Demande » : Quantité que les consommateurs achètent à un prix donné."
+ },
+ {
+  "ch": 26,
+  "q": "Dans quelle UE étudie-t-on « Demande » ?",
+  "o": [
+   "Droit civil",
+   "Microéconomie",
+   "Algorithmique"
+  ],
+  "a": 1,
+  "e": "« Demande » : Quantité que les consommateurs achètent à un prix donné."
+ },
+ {
+  "ch": 27,
+  "q": "Que désigne « Élasticité » ?",
+  "o": [
+   "Sensibilité de la quantité demandée à une variation du prix.",
+   "Délai après lequel un droit ne peut plus être exercé.",
+   "Propriété d’une fonction dont la courbe se trace sans rupture."
+  ],
+  "a": 0,
+  "e": "« Élasticité » : Sensibilité de la quantité demandée à une variation du prix."
+ },
+ {
+  "ch": 27,
+  "q": "Quelle notion correspond à : « Sensibilité de la quantité demandée à une variation du prix. » ?",
+  "o": [
+   "Data description",
+   "Élasticité",
+   "Cinématique"
+  ],
+  "a": 1,
+  "e": "« Élasticité » : Sensibilité de la quantité demandée à une variation du prix."
+ },
+ {
+  "ch": 28,
+  "q": "Que désigne « Coût marginal » ?",
+  "o": [
+   "Résumé court d’un article scientifique.",
+   "Coût de production d’une unité supplémentaire.",
+   "Taux de variation instantané d’une fonction en un point."
+  ],
+  "a": 1,
+  "e": "« Coût marginal » : Coût de production d’une unité supplémentaire."
+ },
+ {
+  "ch": 28,
+  "q": "Quelle notion correspond à : « Coût de production d’une unité supplémentaire. » ?",
+  "o": [
+   "Citations",
+   "Forces",
+   "Coût marginal"
+  ],
+  "a": 2,
+  "e": "« Coût marginal » : Coût de production d’une unité supplémentaire."
+ },
+ {
+  "ch": 28,
+  "q": "Dans quelle UE étudie-t-on « Coût marginal » ?",
+  "o": [
+   "Microéconomie",
+   "Droit civil",
+   "Algorithmique"
+  ],
+  "a": 0,
+  "e": "« Coût marginal » : Coût de production d’une unité supplémentaire."
+ },
+ {
+  "ch": 29,
+  "q": "Que désigne « Marché concurrentiel » ?",
+  "o": [
+   "Tournure qui met l’action au premier plan, courante en science.",
+   "Aire algébrique sous la courbe d’une fonction.",
+   "Marché où aucun acteur ne fixe seul le prix."
+  ],
+  "a": 2,
+  "e": "« Marché concurrentiel » : Marché où aucun acteur ne fixe seul le prix."
+ },
+ {
+  "ch": 29,
+  "q": "Quelle notion correspond à : « Marché où aucun acteur ne fixe seul le prix. » ?",
+  "o": [
+   "Marché concurrentiel",
+   "Variables et types",
+   "Énergie"
+  ],
+  "a": 0,
+  "e": "« Marché concurrentiel » : Marché où aucun acteur ne fixe seul le prix."
+ },
+ {
+  "ch": 30,
+  "q": "Que désigne « Personnalité juridique » ?",
+  "o": [
+   "Aptitude à être titulaire de droits et d’obligations.",
+   "Mots de liaison qui structurent l’argumentation.",
+   "Somme infinie de termes d’une suite."
+  ],
+  "a": 0,
+  "e": "« Personnalité juridique » : Aptitude à être titulaire de droits et d’obligations."
+ },
+ {
+  "ch": 30,
+  "q": "Quelle notion correspond à : « Aptitude à être titulaire de droits et d’obligations. » ?",
+  "o": [
+   "Boucles",
+   "Personnalité juridique",
+   "Quantité de mouvement"
+  ],
+  "a": 1,
+  "e": "« Personnalité juridique » : Aptitude à être titulaire de droits et d’obligations."
+ },
+ {
+  "ch": 30,
+  "q": "Dans quelle UE étudie-t-on « Personnalité juridique » ?",
+  "o": [
+   "Anglais scientifique",
+   "Analyse",
+   "Droit civil"
+  ],
+  "a": 2,
+  "e": "« Personnalité juridique » : Aptitude à être titulaire de droits et d’obligations."
+ },
+ {
+  "ch": 31,
+  "q": "Que désigne « Contrat » ?",
+  "o": [
+   "Vocabulaire pour décrire tendances et chiffres.",
+   "Accord de volontés destiné à créer des obligations.",
+   "Étude du mouvement sans considérer ses causes."
+  ],
+  "a": 1,
+  "e": "« Contrat » : Accord de volontés destiné à créer des obligations."
+ },
+ {
+  "ch": 31,
+  "q": "Quelle notion correspond à : « Accord de volontés destiné à créer des obligations. » ?",
+  "o": [
+   "Tableaux",
+   "Oscillations",
+   "Contrat"
+  ],
+  "a": 2,
+  "e": "« Contrat » : Accord de volontés destiné à créer des obligations."
+ },
+ {
+  "ch": 32,
+  "q": "Que désigne « Responsabilité » ?",
+  "o": [
+   "Références qui attribuent une idée à sa source.",
+   "Action qui modifie la vitesse ou la forme d’un corps.",
+   "Obligation de réparer le dommage causé à autrui."
+  ],
+  "a": 2,
+  "e": "« Responsabilité » : Obligation de réparer le dommage causé à autrui."
+ },
+ {
+  "ch": 32,
+  "q": "Quelle notion correspond à : « Obligation de réparer le dommage causé à autrui. » ?",
+  "o": [
+   "Responsabilité",
+   "Récursivité",
+   "Atome"
+  ],
+  "a": 0,
+  "e": "« Responsabilité » : Obligation de réparer le dommage causé à autrui."
+ },
+ {
+  "ch": 32,
+  "q": "Dans quelle UE étudie-t-on « Responsabilité » ?",
+  "o": [
+   "Anglais scientifique",
+   "Droit civil",
+   "Analyse"
+  ],
+  "a": 1,
+  "e": "« Responsabilité » : Obligation de réparer le dommage causé à autrui."
+ },
+ {
+  "ch": 33,
+  "q": "Que désigne « Propriété » ?",
+  "o": [
+   "Droit d’user, de jouir et de disposer d’un bien.",
+   "Case mémoire nommée qui contient une valeur d’un type donné.",
+   "Capacité d’un système à produire un travail."
+  ],
+  "a": 0,
+  "e": "« Propriété » : Droit d’user, de jouir et de disposer d’un bien."
+ },
+ {
+  "ch": 33,
+  "q": "Quelle notion correspond à : « Droit d’user, de jouir et de disposer d’un bien. » ?",
+  "o": [
+   "Complexité",
+   "Propriété",
+   "Liaisons"
+  ],
+  "a": 1,
+  "e": "« Propriété » : Droit d’user, de jouir et de disposer d’un bien."
+ },
+ {
+  "ch": 34,
+  "q": "Que désigne « Prescription » ?",
+  "o": [
+   "Structure qui répète des instructions tant qu’une condition est vraie.",
+   "Délai après lequel un droit ne peut plus être exercé.",
+   "Produit de la masse par la vitesse d’un corps."
+  ],
+  "a": 1,
+  "e": "« Prescription » : Délai après lequel un droit ne peut plus être exercé."
+ },
+ {
+  "ch": 34,
+  "q": "Quelle notion correspond à : « Délai après lequel un droit ne peut plus être exercé. » ?",
+  "o": [
+   "Limites",
+   "Mole",
+   "Prescription"
+  ],
+  "a": 2,
+  "e": "« Prescription » : Délai après lequel un droit ne peut plus être exercé."
+ },
+ {
+  "ch": 34,
+  "q": "Dans quelle UE étudie-t-on « Prescription » ?",
+  "o": [
+   "Droit civil",
+   "Anglais scientifique",
+   "Analyse"
+  ],
+  "a": 0,
+  "e": "« Prescription » : Délai après lequel un droit ne peut plus être exercé."
+ },
+ {
+  "ch": 35,
+  "q": "Que désigne « Abstract » ?",
+  "o": [
+   "Suite de valeurs de même type accessibles par leur indice.",
+   "Mouvement périodique autour d’une position d’équilibre.",
+   "Résumé court d’un article scientifique."
+  ],
+  "a": 2,
+  "e": "« Abstract » : Résumé court d’un article scientifique."
+ },
+ {
+  "ch": 35,
+  "q": "Quelle notion correspond à : « Résumé court d’un article scientifique. » ?",
+  "o": [
+   "Abstract",
+   "Continuité",
+   "Acides et bases"
+  ],
+  "a": 0,
+  "e": "« Abstract » : Résumé court d’un article scientifique."
+ },
+ {
+  "ch": 36,
+  "q": "Que désigne « Passive voice » ?",
+  "o": [
+   "Tournure qui met l’action au premier plan, courante en science.",
+   "Fonction qui s’appelle elle-même jusqu’à un cas de base.",
+   "Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+  ],
+  "a": 0,
+  "e": "« Passive voice » : Tournure qui met l’action au premier plan, courante en science."
+ },
+ {
+  "ch": 36,
+  "q": "Quelle notion correspond à : « Tournure qui met l’action au premier plan, courante en science. » ?",
+  "o": [
+   "Dérivées",
+   "Passive voice",
+   "Oxydoréduction"
+  ],
+  "a": 1,
+  "e": "« Passive voice » : Tournure qui met l’action au premier plan, courante en science."
+ },
+ {
+  "ch": 36,
+  "q": "Dans quelle UE étudie-t-on « Passive voice » ?",
+  "o": [
+   "Algorithmique",
+   "Mécanique",
+   "Anglais scientifique"
+  ],
+  "a": 2,
+  "e": "« Passive voice » : Tournure qui met l’action au premier plan, courante en science."
+ },
+ {
+  "ch": 37,
+  "q": "Que désigne « Linking words » ?",
+  "o": [
+   "Mesure du coût d’un algorithme selon la taille des données.",
+   "Mots de liaison qui structurent l’argumentation.",
+   "Forces qui assemblent des atomes en molécules."
+  ],
+  "a": 1,
+  "e": "« Linking words » : Mots de liaison qui structurent l’argumentation."
+ },
+ {
+  "ch": 37,
+  "q": "Quelle notion correspond à : « Mots de liaison qui structurent l’argumentation. » ?",
+  "o": [
+   "Intégrales",
+   "Cellule",
+   "Linking words"
+  ],
+  "a": 2,
+  "e": "« Linking words » : Mots de liaison qui structurent l’argumentation."
+ },
+ {
+  "ch": 38,
+  "q": "Que désigne « Data description » ?",
+  "o": [
+   "Valeur vers laquelle tend une fonction quand x s’approche d’un point.",
+   "Quantité de matière contenant 6,022 × 10²³ entités.",
+   "Vocabulaire pour décrire tendances et chiffres."
+  ],
+  "a": 2,
+  "e": "« Data description » : Vocabulaire pour décrire tendances et chiffres."
+ },
+ {
+  "ch": 38,
+  "q": "Quelle notion correspond à : « Vocabulaire pour décrire tendances et chiffres. » ?",
+  "o": [
+   "Data description",
+   "Séries",
+   "Membrane"
+  ],
+  "a": 0,
+  "e": "« Data description » : Vocabulaire pour décrire tendances et chiffres."
+ },
+ {
+  "ch": 38,
+  "q": "Dans quelle UE étudie-t-on « Data description » ?",
+  "o": [
+   "Algorithmique",
+   "Anglais scientifique",
+   "Mécanique"
+  ],
+  "a": 1,
+  "e": "« Data description » : Vocabulaire pour décrire tendances et chiffres."
+ },
+ {
+  "ch": 39,
+  "q": "Que désigne « Citations » ?",
+  "o": [
+   "Références qui attribuent une idée à sa source.",
+   "Propriété d’une fonction dont la courbe se trace sans rupture.",
+   "Espèces qui donnent ou captent des protons."
+  ],
+  "a": 0,
+  "e": "« Citations » : Références qui attribuent une idée à sa source."
+ },
+ {
+  "ch": 39,
+  "q": "Quelle notion correspond à : « Références qui attribuent une idée à sa source. » ?",
+  "o": [
+   "Cinématique",
+   "Citations",
+   "Mitochondrie"
+  ],
+  "a": 1,
+  "e": "« Citations » : Références qui attribuent une idée à sa source."
+ }
+]

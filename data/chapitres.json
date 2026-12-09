@@ -1,0 +1,402 @@
+[
+ {
+  "id": 0,
+  "ue": 0,
+  "t": "Variables et types",
+  "d": "Case mémoire nommée qui contient une valeur d’un type donné.",
+  "min": 10,
+  "df": 1,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 1,
+  "ue": 0,
+  "t": "Boucles",
+  "d": "Structure qui répète des instructions tant qu’une condition est vraie.",
+  "min": 17,
+  "df": 3,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 2,
+  "ue": 0,
+  "t": "Tableaux",
+  "d": "Suite de valeurs de même type accessibles par leur indice.",
+  "min": 24,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 3,
+  "ue": 0,
+  "t": "Récursivité",
+  "d": "Fonction qui s’appelle elle-même jusqu’à un cas de base.",
+  "min": 31,
+  "df": 1,
+  "pg": 100,
+  "au": false
+ },
+ {
+  "id": 4,
+  "ue": 0,
+  "t": "Complexité",
+  "d": "Mesure du coût d’un algorithme selon la taille des données.",
+  "min": 13,
+  "df": 3,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 5,
+  "ue": 1,
+  "t": "Limites",
+  "d": "Valeur vers laquelle tend une fonction quand x s’approche d’un point.",
+  "min": 20,
+  "df": 3,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 6,
+  "ue": 1,
+  "t": "Continuité",
+  "d": "Propriété d’une fonction dont la courbe se trace sans rupture.",
+  "min": 27,
+  "df": 2,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 7,
+  "ue": 1,
+  "t": "Dérivées",
+  "d": "Taux de variation instantané d’une fonction en un point.",
+  "min": 34,
+  "df": 1,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 8,
+  "ue": 1,
+  "t": "Intégrales",
+  "d": "Aire algébrique sous la courbe d’une fonction.",
+  "min": 16,
+  "df": 3,
+  "pg": 0,
+  "au": false
+ },
+ {
+  "id": 9,
+  "ue": 1,
+  "t": "Séries",
+  "d": "Somme infinie de termes d’une suite.",
+  "min": 23,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 10,
+  "ue": 2,
+  "t": "Cinématique",
+  "d": "Étude du mouvement sans considérer ses causes.",
+  "min": 30,
+  "df": 2,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 11,
+  "ue": 2,
+  "t": "Forces",
+  "d": "Action qui modifie la vitesse ou la forme d’un corps.",
+  "min": 12,
+  "df": 1,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 12,
+  "ue": 2,
+  "t": "Énergie",
+  "d": "Capacité d’un système à produire un travail.",
+  "min": 19,
+  "df": 3,
+  "pg": 0,
+  "au": true
+ },
+ {
+  "id": 13,
+  "ue": 2,
+  "t": "Quantité de mouvement",
+  "d": "Produit de la masse par la vitesse d’un corps.",
+  "min": 26,
+  "df": 2,
+  "pg": 100,
+  "au": false
+ },
+ {
+  "id": 14,
+  "ue": 2,
+  "t": "Oscillations",
+  "d": "Mouvement périodique autour d’une position d’équilibre.",
+  "min": 33,
+  "df": 1,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 15,
+  "ue": 3,
+  "t": "Atome",
+  "d": "Plus petite unité d’un élément, formée d’un noyau et d’électrons.",
+  "min": 15,
+  "df": 1,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 16,
+  "ue": 3,
+  "t": "Liaisons",
+  "d": "Forces qui assemblent des atomes en molécules.",
+  "min": 22,
+  "df": 3,
+  "pg": 0,
+  "au": true
+ },
+ {
+  "id": 17,
+  "ue": 3,
+  "t": "Mole",
+  "d": "Quantité de matière contenant 6,022 × 10²³ entités.",
+  "min": 29,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 18,
+  "ue": 3,
+  "t": "Acides et bases",
+  "d": "Espèces qui donnent ou captent des protons.",
+  "min": 11,
+  "df": 1,
+  "pg": 100,
+  "au": false
+ },
+ {
+  "id": 19,
+  "ue": 3,
+  "t": "Oxydoréduction",
+  "d": "Réaction avec transfert d’électrons entre espèces.",
+  "min": 18,
+  "df": 3,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 20,
+  "ue": 4,
+  "t": "Cellule",
+  "d": "Unité de base de tout être vivant.",
+  "min": 25,
+  "df": 3,
+  "pg": 0,
+  "au": true
+ },
+ {
+  "id": 21,
+  "ue": 4,
+  "t": "Membrane",
+  "d": "Enveloppe qui contrôle les échanges de la cellule.",
+  "min": 32,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 22,
+  "ue": 4,
+  "t": "Mitochondrie",
+  "d": "Organite qui produit l’énergie sous forme d’ATP.",
+  "min": 14,
+  "df": 1,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 23,
+  "ue": 4,
+  "t": "ADN",
+  "d": "Molécule portant l’information génétique.",
+  "min": 21,
+  "df": 3,
+  "pg": 64,
+  "au": false
+ },
+ {
+  "id": 24,
+  "ue": 4,
+  "t": "Division cellulaire",
+  "d": "Processus par lequel une cellule donne deux cellules filles.",
+  "min": 28,
+  "df": 2,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 25,
+  "ue": 5,
+  "t": "Offre",
+  "d": "Quantité qu’un producteur propose à un prix donné.",
+  "min": 10,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 26,
+  "ue": 5,
+  "t": "Demande",
+  "d": "Quantité que les consommateurs achètent à un prix donné.",
+  "min": 17,
+  "df": 1,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 27,
+  "ue": 5,
+  "t": "Élasticité",
+  "d": "Sensibilité de la quantité demandée à une variation du prix.",
+  "min": 24,
+  "df": 3,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 28,
+  "ue": 5,
+  "t": "Coût marginal",
+  "d": "Coût de production d’une unité supplémentaire.",
+  "min": 31,
+  "df": 2,
+  "pg": 25,
+  "au": false
+ },
+ {
+  "id": 29,
+  "ue": 5,
+  "t": "Marché concurrentiel",
+  "d": "Marché où aucun acteur ne fixe seul le prix.",
+  "min": 13,
+  "df": 1,
+  "pg": 0,
+  "au": true
+ },
+ {
+  "id": 30,
+  "ue": 6,
+  "t": "Personnalité juridique",
+  "d": "Aptitude à être titulaire de droits et d’obligations.",
+  "min": 20,
+  "df": 1,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 31,
+  "ue": 6,
+  "t": "Contrat",
+  "d": "Accord de volontés destiné à créer des obligations.",
+  "min": 27,
+  "df": 3,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 32,
+  "ue": 6,
+  "t": "Responsabilité",
+  "d": "Obligation de réparer le dommage causé à autrui.",
+  "min": 34,
+  "df": 2,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 33,
+  "ue": 6,
+  "t": "Propriété",
+  "d": "Droit d’user, de jouir et de disposer d’un bien.",
+  "min": 16,
+  "df": 1,
+  "pg": 0,
+  "au": false
+ },
+ {
+  "id": 34,
+  "ue": 6,
+  "t": "Prescription",
+  "d": "Délai après lequel un droit ne peut plus être exercé.",
+  "min": 23,
+  "df": 3,
+  "pg": 100,
+  "au": true
+ },
+ {
+  "id": 35,
+  "ue": 7,
+  "t": "Abstract",
+  "d": "Résumé court d’un article scientifique.",
+  "min": 30,
+  "df": 3,
+  "pg": 64,
+  "au": true
+ },
+ {
+  "id": 36,
+  "ue": 7,
+  "t": "Passive voice",
+  "d": "Tournure qui met l’action au premier plan, courante en science.",
+  "min": 12,
+  "df": 2,
+  "pg": 25,
+  "au": true
+ },
+ {
+  "id": 37,
+  "ue": 7,
+  "t": "Linking words",
+  "d": "Mots de liaison qui structurent l’argumentation.",
+  "min": 19,
+  "df": 1,
+  "pg": 0,
+  "au": true
+ },
+ {
+  "id": 38,
+  "ue": 7,
+  "t": "Data description",
+  "d": "Vocabulaire pour décrire tendances et chiffres.",
+  "min": 26,
+  "df": 3,
+  "pg": 100,
+  "au": false
+ },
+ {
+  "id": 39,
+  "ue": 7,
+  "t": "Citations",
+  "d": "Références qui attribuent une idée à sa source.",
+  "min": 33,
+  "df": 2,
+  "pg": 100,
+  "au": true
+ }
+]

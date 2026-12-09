@@ -1,0 +1,66 @@
+[
+ {
+  "code": "INF101",
+  "nom": "Algorithmique",
+  "description": "Penser et écrire des programmes clairs.",
+  "couleur": "#2457c5",
+  "icone": "💻",
+  "formule": "T(n) = O(n log n)"
+ },
+ {
+  "code": "MAT102",
+  "nom": "Analyse",
+  "description": "Limites, dérivées et intégrales.",
+  "couleur": "#1b8a5a",
+  "icone": "📐",
+  "formule": "f′(x) = lim (f(x+h) − f(x)) / h"
+ },
+ {
+  "code": "PHY103",
+  "nom": "Mécanique",
+  "description": "Mouvement, forces et énergie.",
+  "couleur": "#f29a1f",
+  "icone": "⚙️",
+  "formule": "F = m · a"
+ },
+ {
+  "code": "CHM104",
+  "nom": "Chimie générale",
+  "description": "Atomes, liaisons et réactions.",
+  "couleur": "#e5484d",
+  "icone": "⚗️",
+  "formule": "n = m / M"
+ },
+ {
+  "code": "BIO105",
+  "nom": "Biologie cellulaire",
+  "description": "Structure et fonctionnement de la cellule.",
+  "couleur": "#8b5cf6",
+  "icone": "🧬",
+  "formule": "ATP → ADP + Pi"
+ },
+ {
+  "code": "ECO106",
+  "nom": "Microéconomie",
+  "description": "Marchés, prix et comportements.",
+  "couleur": "#0ea5a4",
+  "icone": "📈",
+  "formule": "E = (ΔQ/Q) / (ΔP/P)"
+ },
+ {
+  "code": "DRT107",
+  "nom": "Droit civil",
+  "description": "Personnes, contrats et responsabilité.",
+  "couleur": "#d946a8",
+  "icone": "⚖️",
+  "formule": "Responsabilité = faute + dommage + lien causal"
+ },
+ {
+  "code": "LNG108",
+  "nom": "Anglais scientifique",
+  "description": "Lire et rédiger des textes techniques.",
+  "couleur": "#3b82f6",
+  "icone": "🌍",
+  "formule": "Subject + verb + object"
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "ch": 0,
+  "f": "Que désigne « Variables et types » ?",
+  "b": "Case mémoire nommée qui contient une valeur d’un type donné."
+ },
+ {
+  "ch": 0,
+  "f": "Quelle notion correspond à : « Case mémoire nommée qui contient une valeur d’un type donné. » ?",
+  "b": "Variables et types"
+ },
+ {
+  "ch": 0,
+  "f": "Dans quelle UE étudie-t-on « Variables et types » ?",
+  "b": "Algorithmique"
+ },
+ {
+  "ch": 1,
+  "f": "Que désigne « Boucles » ?",
+  "b": "Structure qui répète des instructions tant qu’une condition est vraie."
+ },
+ {
+  "ch": 1,
+  "f": "Quelle notion correspond à : « Structure qui répète des instructions tant qu’une condition est vraie. » ?",
+  "b": "Boucles"
+ },
+ {
+  "ch": 2,
+  "f": "Que désigne « Tableaux » ?",
+  "b": "Suite de valeurs de même type accessibles par leur indice."
+ },
+ {
+  "ch": 2,
+  "f": "Quelle notion correspond à : « Suite de valeurs de même type accessibles par leur indice. » ?",
+  "b": "Tableaux"
+ },
+ {
+  "ch": 2,
+  "f": "Dans quelle UE étudie-t-on « Tableaux » ?",
+  "b": "Algorithmique"
+ },
+ {
+  "ch": 3,
+  "f": "Que désigne « Récursivité » ?",
+  "b": "Fonction qui s’appelle elle-même jusqu’à un cas de base."
+ },
+ {
+  "ch": 3,
+  "f": "Quelle notion correspond à : « Fonction qui s’appelle elle-même jusqu’à un cas de base. » ?",
+  "b": "Récursivité"
+ },
+ {
+  "ch": 4,
+  "f": "Que désigne « Complexité » ?",
+  "b": "Mesure du coût d’un algorithme selon la taille des données."
+ },
+ {
+  "ch": 4,
+  "f": "Quelle notion correspond à : « Mesure du coût d’un algorithme selon la taille des données. » ?",
+  "b": "Complexité"
+ },
+ {
+  "ch": 4,
+  "f": "Dans quelle UE étudie-t-on « Complexité » ?",
+  "b": "Algorithmique"
+ },
+ {
+  "ch": 5,
+  "f": "Que désigne « Limites » ?",
+  "b": "Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+ },
+ {
+  "ch": 5,
+  "f": "Quelle notion correspond à : « Valeur vers laquelle tend une fonction quand x s’approche d’un point. » ?",
+  "b": "Limites"
+ },
+ {
+  "ch": 6,
+  "f": "Que désigne « Continuité » ?",
+  "b": "Propriété d’une fonction dont la courbe se trace sans rupture."
+ },
+ {
+  "ch": 6,
+  "f": "Quelle notion correspond à : « Propriété d’une fonction dont la courbe se trace sans rupture. » ?",
+  "b": "Continuité"
+ },
+ {
+  "ch": 6,
+  "f": "Dans quelle UE étudie-t-on « Continuité » ?",
+  "b": "Analyse"
+ },
+ {
+  "ch": 7,
+  "f": "Que désigne « Dérivées » ?",
+  "b": "Taux de variation instantané d’une fonction en un point."
+ },
+ {
+  "ch": 7,
+  "f": "Quelle notion correspond à : « Taux de variation instantané d’une fonction en un point. » ?",
+  "b": "Dérivées"
+ },
+ {
+  "ch": 8,
+  "f": "Que désigne « Intégrales » ?",
+  "b": "Aire algébrique sous la courbe d’une fonction."
+ },
+ {
+  "ch": 8,
+  "f": "Quelle notion correspond à : « Aire algébrique sous la courbe d’une fonction. » ?",
+  "b": "Intégrales"
+ },
+ {
+  "ch": 8,
+  "f": "Dans quelle UE étudie-t-on « Intégrales » ?",
+  "b": "Analyse"
+ },
+ {
+  "ch": 9,
+  "f": "Que désigne « Séries » ?",
+  "b": "Somme infinie de termes d’une suite."
+ },
+ {
+  "ch": 9,
+  "f": "Quelle notion correspond à : « Somme infinie de termes d’une suite. » ?",
+  "b": "Séries"
+ },
+ {
+  "ch": 10,
+  "f": "Que désigne « Cinématique » ?",
+  "b": "Étude du mouvement sans considérer ses causes."
+ },
+ {
+  "ch": 10,
+  "f": "Quelle notion correspond à : « Étude du mouvement sans considérer ses causes. » ?",
+  "b": "Cinématique"
+ },
+ {
+  "ch": 10,
+  "f": "Dans quelle UE étudie-t-on « Cinématique » ?",
+  "b": "Mécanique"
+ },
+ {
+  "ch": 11,
+  "f": "Que désigne « Forces » ?",
+  "b": "Action qui modifie la vitesse ou la forme d’un corps."
+ },
+ {
+  "ch": 11,
+  "f": "Quelle notion correspond à : « Action qui modifie la vitesse ou la forme d’un corps. » ?",
+  "b": "Forces"
+ },
+ {
+  "ch": 12,
+  "f": "Que désigne « Énergie » ?",
+  "b": "Capacité d’un système à produire un travail."
+ },
+ {
+  "ch": 12,
+  "f": "Quelle notion correspond à : « Capacité d’un système à produire un travail. » ?",
+  "b": "Énergie"
+ },
+ {
+  "ch": 12,
+  "f": "Dans quelle UE étudie-t-on « Énergie » ?",
+  "b": "Mécanique"
+ },
+ {
+  "ch": 13,
+  "f": "Que désigne « Quantité de mouvement » ?",
+  "b": "Produit de la masse par la vitesse d’un corps."
+ },
+ {
+  "ch": 13,
+  "f": "Quelle notion correspond à : « Produit de la masse par la vitesse d’un corps. » ?",
+  "b": "Quantité de mouvement"
+ },
+ {
+  "ch": 14,
+  "f": "Que désigne « Oscillations » ?",
+  "b": "Mouvement périodique autour d’une position d’équilibre."
+ },
+ {
+  "ch": 14,
+  "f": "Quelle notion correspond à : « Mouvement périodique autour d’une position d’équilibre. » ?",
+  "b": "Oscillations"
+ },
+ {
+  "ch": 14,
+  "f": "Dans quelle UE étudie-t-on « Oscillations » ?",
+  "b": "Mécanique"
+ },
+ {
+  "ch": 15,
+  "f": "Que désigne « Atome » ?",
+  "b": "Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+ },
+ {
+  "ch": 15,
+  "f": "Quelle notion correspond à : « Plus petite unité d’un élément, formée d’un noyau et d’électrons. » ?",
+  "b": "Atome"
+ },
+ {
+  "ch": 16,
+  "f": "Que désigne « Liaisons » ?",
+  "b": "Forces qui assemblent des atomes en molécules."
+ },
+ {
+  "ch": 16,
+  "f": "Quelle notion correspond à : « Forces qui assemblent des atomes en molécules. » ?",
+  "b": "Liaisons"
+ },
+ {
+  "ch": 16,
+  "f": "Dans quelle UE étudie-t-on « Liaisons » ?",
+  "b": "Chimie générale"
+ },
+ {
+  "ch": 17,
+  "f": "Que désigne « Mole » ?",
+  "b": "Quantité de matière contenant 6,022 × 10²³ entités."
+ },
+ {
+  "ch": 17,
+  "f": "Quelle notion correspond à : « Quantité de matière contenant 6,022 × 10²³ entités. » ?",
+  "b": "Mole"
+ },
+ {
+  "ch": 18,
+  "f": "Que désigne « Acides et bases » ?",
+  "b": "Espèces qui donnent ou captent des protons."
+ },
+ {
+  "ch": 18,
+  "f": "Quelle notion correspond à : « Espèces qui donnent ou captent des protons. » ?",
+  "b": "Acides et bases"
+ },
+ {
+  "ch": 18,
+  "f": "Dans quelle UE étudie-t-on « Acides et bases » ?",
+  "b": "Chimie générale"
+ },
+ {
+  "ch": 19,
+  "f": "Que désigne « Oxydoréduction » ?",
+  "b": "Réaction avec transfert d’électrons entre espèces."
+ },
+ {
+  "ch": 19,
+  "f": "Quelle notion correspond à : « Réaction avec transfert d’électrons entre espèces. » ?",
+  "b": "Oxydoréduction"
+ },
+ {
+  "ch": 20,
+  "f": "Que désigne « Cellule » ?",
+  "b": "Unité de base de tout être vivant."
+ },
+ {
+  "ch": 20,
+  "f": "Quelle notion correspond à : « Unité de base de tout être vivant. » ?",
+  "b": "Cellule"
+ },
+ {
+  "ch": 20,
+  "f": "Dans quelle UE étudie-t-on « Cellule » ?",
+  "b": "Biologie cellulaire"
+ },
+ {
+  "ch": 21,
+  "f": "Que désigne « Membrane » ?",
+  "b": "Enveloppe qui contrôle les échanges de la cellule."
+ },
+ {
+  "ch": 21,
+  "f": "Quelle notion correspond à : « Enveloppe qui contrôle les échanges de la cellule. » ?",
+  "b": "Membrane"
+ },
+ {
+  "ch": 22,
+  "f": "Que désigne « Mitochondrie » ?",
+  "b": "Organite qui produit l’énergie sous forme d’ATP."
+ },
+ {
+  "ch": 22,
+  "f": "Quelle notion correspond à : « Organite qui produit l’énergie sous forme d’ATP. » ?",
+  "b": "Mitochondrie"
+ },
+ {
+  "ch": 22,
+  "f": "Dans quelle UE étudie-t-on « Mitochondrie » ?",
+  "b": "Biologie cellulaire"
+ },
+ {
+  "ch": 23,
+  "f": "Que désigne « ADN » ?",
+  "b": "Molécule portant l’information génétique."
+ },
+ {
+  "ch": 23,
+  "f": "Quelle notion correspond à : « Molécule portant l’information génétique. » ?",
+  "b": "ADN"
+ },
+ {
+  "ch": 24,
+  "f": "Que désigne « Division cellulaire » ?",
+  "b": "Processus par lequel une cellule donne deux cellules filles."
+ },
+ {
+  "ch": 24,
+  "f": "Quelle notion correspond à : « Processus par lequel une cellule donne deux cellules filles. » ?",
+  "b": "Division cellulaire"
+ },
+ {
+  "ch": 24,
+  "f": "Dans quelle UE étudie-t-on « Division cellulaire » ?",
+  "b": "Biologie cellulaire"
+ },
+ {
+  "ch": 25,
+  "f": "Que désigne « Offre » ?",
+  "b": "Quantité qu’un producteur propose à un prix donné."
+ },
+ {
+  "ch": 25,
+  "f": "Quelle notion correspond à : « Quantité qu’un producteur propose à un prix donné. » ?",
+  "b": "Offre"
+ },
+ {
+  "ch": 26,
+  "f": "Que désigne « Demande » ?",
+  "b": "Quantité que les consommateurs achètent à un prix donné."
+ },
+ {
+  "ch": 26,
+  "f": "Quelle notion correspond à : « Quantité que les consommateurs achètent à un prix donné. » ?",
+  "b": "Demande"
+ },
+ {
+  "ch": 26,
+  "f": "Dans quelle UE étudie-t-on « Demande » ?",
+  "b": "Microéconomie"
+ },
+ {
+  "ch": 27,
+  "f": "Que désigne « Élasticité » ?",
+  "b": "Sensibilité de la quantité demandée à une variation du prix."
+ },
+ {
+  "ch": 27,
+  "f": "Quelle notion correspond à : « Sensibilité de la quantité demandée à une variation du prix. » ?",
+  "b": "Élasticité"
+ },
+ {
+  "ch": 28,
+  "f": "Que désigne « Coût marginal » ?",
+  "b": "Coût de production d’une unité supplémentaire."
+ },
+ {
+  "ch": 28,
+  "f": "Quelle notion correspond à : « Coût de production d’une unité supplémentaire. » ?",
+  "b": "Coût marginal"
+ },
+ {
+  "ch": 28,
+  "f": "Dans quelle UE étudie-t-on « Coût marginal » ?",
+  "b": "Microéconomie"
+ },
+ {
+  "ch": 29,
+  "f": "Que désigne « Marché concurrentiel » ?",
+  "b": "Marché où aucun acteur ne fixe seul le prix."
+ },
+ {
+  "ch": 29,
+  "f": "Quelle notion correspond à : « Marché où aucun acteur ne fixe seul le prix. » ?",
+  "b": "Marché concurrentiel"
+ },
+ {
+  "ch": 30,
+  "f": "Que désigne « Personnalité juridique » ?",
+  "b": "Aptitude à être titulaire de droits et d’obligations."
+ },
+ {
+  "ch": 30,
+  "f": "Quelle notion correspond à : « Aptitude à être titulaire de droits et d’obligations. » ?",
+  "b": "Personnalité juridique"
+ },
+ {
+  "ch": 30,
+  "f": "Dans quelle UE étudie-t-on « Personnalité juridique » ?",
+  "b": "Droit civil"
+ },
+ {
+  "ch": 31,
+  "f": "Que désigne « Contrat » ?",
+  "b": "Accord de volontés destiné à créer des obligations."
+ },
+ {
+  "ch": 31,
+  "f": "Quelle notion correspond à : « Accord de volontés destiné à créer des obligations. » ?",
+  "b": "Contrat"
+ },
+ {
+  "ch": 32,
+  "f": "Que désigne « Responsabilité » ?",
+  "b": "Obligation de réparer le dommage causé à autrui."
+ },
+ {
+  "ch": 32,
+  "f": "Quelle notion correspond à : « Obligation de réparer le dommage causé à autrui. » ?",
+  "b": "Responsabilité"
+ },
+ {
+  "ch": 32,
+  "f": "Dans quelle UE étudie-t-on « Responsabilité » ?",
+  "b": "Droit civil"
+ },
+ {
+  "ch": 33,
+  "f": "Que désigne « Propriété » ?",
+  "b": "Droit d’user, de jouir et de disposer d’un bien."
+ },
+ {
+  "ch": 33,
+  "f": "Quelle notion correspond à : « Droit d’user, de jouir et de disposer d’un bien. » ?",
+  "b": "Propriété"
+ },
+ {
+  "ch": 34,
+  "f": "Que désigne « Prescription » ?",
+  "b": "Délai après lequel un droit ne peut plus être exercé."
+ },
+ {
+  "ch": 34,
+  "f": "Quelle notion correspond à : « Délai après lequel un droit ne peut plus être exercé. » ?",
+  "b": "Prescription"
+ },
+ {
+  "ch": 34,
+  "f": "Dans quelle UE étudie-t-on « Prescription » ?",
+  "b": "Droit civil"
+ },
+ {
+  "ch": 35,
+  "f": "Que désigne « Abstract » ?",
+  "b": "Résumé court d’un article scientifique."
+ },
+ {
+  "ch": 35,
+  "f": "Quelle notion correspond à : « Résumé court d’un article scientifique. » ?",
+  "b": "Abstract"
+ },
+ {
+  "ch": 36,
+  "f": "Que désigne « Passive voice » ?",
+  "b": "Tournure qui met l’action au premier plan, courante en science."
+ },
+ {
+  "ch": 36,
+  "f": "Quelle notion correspond à : « Tournure qui met l’action au premier plan, courante en science. » ?",
+  "b": "Passive voice"
+ },
+ {
+  "ch": 36,
+  "f": "Dans quelle UE étudie-t-on « Passive voice » ?",
+  "b": "Anglais scientifique"
+ },
+ {
+  "ch": 37,
+  "f": "Que désigne « Linking words » ?",
+  "b": "Mots de liaison qui structurent l’argumentation."
+ },
+ {
+  "ch": 37,
+  "f": "Quelle notion correspond à : « Mots de liaison qui structurent l’argumentation. » ?",
+  "b": "Linking words"
+ },
+ {
+  "ch": 38,
+  "f": "Que désigne « Data description » ?",
+  "b": "Vocabulaire pour décrire tendances et chiffres."
+ },
+ {
+  "ch": 38,
+  "f": "Quelle notion correspond à : « Vocabulaire pour décrire tendances et chiffres. » ?",
+  "b": "Data description"
+ },
+ {
+  "ch": 38,
+  "f": "Dans quelle UE étudie-t-on « Data description » ?",
+  "b": "Anglais scientifique"
+ },
+ {
+  "ch": 39,
+  "f": "Que désigne « Citations » ?",
+  "b": "Références qui attribuent une idée à sa source."
+ },
+ {
+  "ch": 39,
+  "f": "Quelle notion correspond à : « Références qui attribuent une idée à sa source. » ?",
+  "b": "Citations"
+ }
+]

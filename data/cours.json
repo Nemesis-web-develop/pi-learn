@@ -1,0 +1,882 @@
+[
+ {
+  "chapitre": 0,
+  "titre": "Variables et types",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Variables et types dans l’UE Algorithmique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Case mémoire nommée qui contient une valeur d’un type donné."
+   },
+   {
+    "titre": "Formule",
+    "texte": "T(n) = O(n log n)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Case mémoire nommée qui contient une valeur d’un type donné."
+   }
+  ]
+ },
+ {
+  "chapitre": 1,
+  "titre": "Boucles",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Boucles dans l’UE Algorithmique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Structure qui répète des instructions tant qu’une condition est vraie."
+   },
+   {
+    "titre": "Formule",
+    "texte": "T(n) = O(n log n)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Structure qui répète des instructions tant qu’une condition est vraie."
+   }
+  ]
+ },
+ {
+  "chapitre": 2,
+  "titre": "Tableaux",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Tableaux dans l’UE Algorithmique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Suite de valeurs de même type accessibles par leur indice."
+   },
+   {
+    "titre": "Formule",
+    "texte": "T(n) = O(n log n)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Suite de valeurs de même type accessibles par leur indice."
+   }
+  ]
+ },
+ {
+  "chapitre": 3,
+  "titre": "Récursivité",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Récursivité dans l’UE Algorithmique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Fonction qui s’appelle elle-même jusqu’à un cas de base."
+   },
+   {
+    "titre": "Formule",
+    "texte": "T(n) = O(n log n)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Fonction qui s’appelle elle-même jusqu’à un cas de base."
+   }
+  ]
+ },
+ {
+  "chapitre": 4,
+  "titre": "Complexité",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Complexité dans l’UE Algorithmique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Mesure du coût d’un algorithme selon la taille des données."
+   },
+   {
+    "titre": "Formule",
+    "texte": "T(n) = O(n log n)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Mesure du coût d’un algorithme selon la taille des données."
+   }
+  ]
+ },
+ {
+  "chapitre": 5,
+  "titre": "Limites",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Limites dans l’UE Analyse."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+   },
+   {
+    "titre": "Formule",
+    "texte": "f′(x) = lim (f(x+h) − f(x)) / h"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Valeur vers laquelle tend une fonction quand x s’approche d’un point."
+   }
+  ]
+ },
+ {
+  "chapitre": 6,
+  "titre": "Continuité",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Continuité dans l’UE Analyse."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Propriété d’une fonction dont la courbe se trace sans rupture."
+   },
+   {
+    "titre": "Formule",
+    "texte": "f′(x) = lim (f(x+h) − f(x)) / h"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Propriété d’une fonction dont la courbe se trace sans rupture."
+   }
+  ]
+ },
+ {
+  "chapitre": 7,
+  "titre": "Dérivées",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Dérivées dans l’UE Analyse."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Taux de variation instantané d’une fonction en un point."
+   },
+   {
+    "titre": "Formule",
+    "texte": "f′(x) = lim (f(x+h) − f(x)) / h"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Taux de variation instantané d’une fonction en un point."
+   }
+  ]
+ },
+ {
+  "chapitre": 8,
+  "titre": "Intégrales",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Intégrales dans l’UE Analyse."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Aire algébrique sous la courbe d’une fonction."
+   },
+   {
+    "titre": "Formule",
+    "texte": "f′(x) = lim (f(x+h) − f(x)) / h"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Aire algébrique sous la courbe d’une fonction."
+   }
+  ]
+ },
+ {
+  "chapitre": 9,
+  "titre": "Séries",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Séries dans l’UE Analyse."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Somme infinie de termes d’une suite."
+   },
+   {
+    "titre": "Formule",
+    "texte": "f′(x) = lim (f(x+h) − f(x)) / h"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Somme infinie de termes d’une suite."
+   }
+  ]
+ },
+ {
+  "chapitre": 10,
+  "titre": "Cinématique",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Cinématique dans l’UE Mécanique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Étude du mouvement sans considérer ses causes."
+   },
+   {
+    "titre": "Formule",
+    "texte": "F = m · a"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Étude du mouvement sans considérer ses causes."
+   }
+  ]
+ },
+ {
+  "chapitre": 11,
+  "titre": "Forces",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Forces dans l’UE Mécanique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Action qui modifie la vitesse ou la forme d’un corps."
+   },
+   {
+    "titre": "Formule",
+    "texte": "F = m · a"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Action qui modifie la vitesse ou la forme d’un corps."
+   }
+  ]
+ },
+ {
+  "chapitre": 12,
+  "titre": "Énergie",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Énergie dans l’UE Mécanique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Capacité d’un système à produire un travail."
+   },
+   {
+    "titre": "Formule",
+    "texte": "F = m · a"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Capacité d’un système à produire un travail."
+   }
+  ]
+ },
+ {
+  "chapitre": 13,
+  "titre": "Quantité de mouvement",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Quantité de mouvement dans l’UE Mécanique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Produit de la masse par la vitesse d’un corps."
+   },
+   {
+    "titre": "Formule",
+    "texte": "F = m · a"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Produit de la masse par la vitesse d’un corps."
+   }
+  ]
+ },
+ {
+  "chapitre": 14,
+  "titre": "Oscillations",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Oscillations dans l’UE Mécanique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Mouvement périodique autour d’une position d’équilibre."
+   },
+   {
+    "titre": "Formule",
+    "texte": "F = m · a"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Mouvement périodique autour d’une position d’équilibre."
+   }
+  ]
+ },
+ {
+  "chapitre": 15,
+  "titre": "Atome",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Atome dans l’UE Chimie générale."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+   },
+   {
+    "titre": "Formule",
+    "texte": "n = m / M"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Plus petite unité d’un élément, formée d’un noyau et d’électrons."
+   }
+  ]
+ },
+ {
+  "chapitre": 16,
+  "titre": "Liaisons",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Liaisons dans l’UE Chimie générale."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Forces qui assemblent des atomes en molécules."
+   },
+   {
+    "titre": "Formule",
+    "texte": "n = m / M"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Forces qui assemblent des atomes en molécules."
+   }
+  ]
+ },
+ {
+  "chapitre": 17,
+  "titre": "Mole",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Mole dans l’UE Chimie générale."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Quantité de matière contenant 6,022 × 10²³ entités."
+   },
+   {
+    "titre": "Formule",
+    "texte": "n = m / M"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Quantité de matière contenant 6,022 × 10²³ entités."
+   }
+  ]
+ },
+ {
+  "chapitre": 18,
+  "titre": "Acides et bases",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Acides et bases dans l’UE Chimie générale."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Espèces qui donnent ou captent des protons."
+   },
+   {
+    "titre": "Formule",
+    "texte": "n = m / M"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Espèces qui donnent ou captent des protons."
+   }
+  ]
+ },
+ {
+  "chapitre": 19,
+  "titre": "Oxydoréduction",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Oxydoréduction dans l’UE Chimie générale."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Réaction avec transfert d’électrons entre espèces."
+   },
+   {
+    "titre": "Formule",
+    "texte": "n = m / M"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Réaction avec transfert d’électrons entre espèces."
+   }
+  ]
+ },
+ {
+  "chapitre": 20,
+  "titre": "Cellule",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Cellule dans l’UE Biologie cellulaire."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Unité de base de tout être vivant."
+   },
+   {
+    "titre": "Formule",
+    "texte": "ATP → ADP + Pi"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Unité de base de tout être vivant."
+   }
+  ]
+ },
+ {
+  "chapitre": 21,
+  "titre": "Membrane",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Membrane dans l’UE Biologie cellulaire."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Enveloppe qui contrôle les échanges de la cellule."
+   },
+   {
+    "titre": "Formule",
+    "texte": "ATP → ADP + Pi"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Enveloppe qui contrôle les échanges de la cellule."
+   }
+  ]
+ },
+ {
+  "chapitre": 22,
+  "titre": "Mitochondrie",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Mitochondrie dans l’UE Biologie cellulaire."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Organite qui produit l’énergie sous forme d’ATP."
+   },
+   {
+    "titre": "Formule",
+    "texte": "ATP → ADP + Pi"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Organite qui produit l’énergie sous forme d’ATP."
+   }
+  ]
+ },
+ {
+  "chapitre": 23,
+  "titre": "ADN",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente ADN dans l’UE Biologie cellulaire."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Molécule portant l’information génétique."
+   },
+   {
+    "titre": "Formule",
+    "texte": "ATP → ADP + Pi"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Molécule portant l’information génétique."
+   }
+  ]
+ },
+ {
+  "chapitre": 24,
+  "titre": "Division cellulaire",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Division cellulaire dans l’UE Biologie cellulaire."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Processus par lequel une cellule donne deux cellules filles."
+   },
+   {
+    "titre": "Formule",
+    "texte": "ATP → ADP + Pi"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Processus par lequel une cellule donne deux cellules filles."
+   }
+  ]
+ },
+ {
+  "chapitre": 25,
+  "titre": "Offre",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Offre dans l’UE Microéconomie."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Quantité qu’un producteur propose à un prix donné."
+   },
+   {
+    "titre": "Formule",
+    "texte": "E = (ΔQ/Q) / (ΔP/P)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Quantité qu’un producteur propose à un prix donné."
+   }
+  ]
+ },
+ {
+  "chapitre": 26,
+  "titre": "Demande",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Demande dans l’UE Microéconomie."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Quantité que les consommateurs achètent à un prix donné."
+   },
+   {
+    "titre": "Formule",
+    "texte": "E = (ΔQ/Q) / (ΔP/P)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Quantité que les consommateurs achètent à un prix donné."
+   }
+  ]
+ },
+ {
+  "chapitre": 27,
+  "titre": "Élasticité",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Élasticité dans l’UE Microéconomie."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Sensibilité de la quantité demandée à une variation du prix."
+   },
+   {
+    "titre": "Formule",
+    "texte": "E = (ΔQ/Q) / (ΔP/P)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Sensibilité de la quantité demandée à une variation du prix."
+   }
+  ]
+ },
+ {
+  "chapitre": 28,
+  "titre": "Coût marginal",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Coût marginal dans l’UE Microéconomie."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Coût de production d’une unité supplémentaire."
+   },
+   {
+    "titre": "Formule",
+    "texte": "E = (ΔQ/Q) / (ΔP/P)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Coût de production d’une unité supplémentaire."
+   }
+  ]
+ },
+ {
+  "chapitre": 29,
+  "titre": "Marché concurrentiel",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Marché concurrentiel dans l’UE Microéconomie."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Marché où aucun acteur ne fixe seul le prix."
+   },
+   {
+    "titre": "Formule",
+    "texte": "E = (ΔQ/Q) / (ΔP/P)"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Marché où aucun acteur ne fixe seul le prix."
+   }
+  ]
+ },
+ {
+  "chapitre": 30,
+  "titre": "Personnalité juridique",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Personnalité juridique dans l’UE Droit civil."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Aptitude à être titulaire de droits et d’obligations."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Responsabilité = faute + dommage + lien causal"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Aptitude à être titulaire de droits et d’obligations."
+   }
+  ]
+ },
+ {
+  "chapitre": 31,
+  "titre": "Contrat",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Contrat dans l’UE Droit civil."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Accord de volontés destiné à créer des obligations."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Responsabilité = faute + dommage + lien causal"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Accord de volontés destiné à créer des obligations."
+   }
+  ]
+ },
+ {
+  "chapitre": 32,
+  "titre": "Responsabilité",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Responsabilité dans l’UE Droit civil."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Obligation de réparer le dommage causé à autrui."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Responsabilité = faute + dommage + lien causal"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Obligation de réparer le dommage causé à autrui."
+   }
+  ]
+ },
+ {
+  "chapitre": 33,
+  "titre": "Propriété",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Propriété dans l’UE Droit civil."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Droit d’user, de jouir et de disposer d’un bien."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Responsabilité = faute + dommage + lien causal"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Droit d’user, de jouir et de disposer d’un bien."
+   }
+  ]
+ },
+ {
+  "chapitre": 34,
+  "titre": "Prescription",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Prescription dans l’UE Droit civil."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Délai après lequel un droit ne peut plus être exercé."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Responsabilité = faute + dommage + lien causal"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Délai après lequel un droit ne peut plus être exercé."
+   }
+  ]
+ },
+ {
+  "chapitre": 35,
+  "titre": "Abstract",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Abstract dans l’UE Anglais scientifique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Résumé court d’un article scientifique."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Subject + verb + object"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Résumé court d’un article scientifique."
+   }
+  ]
+ },
+ {
+  "chapitre": 36,
+  "titre": "Passive voice",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Passive voice dans l’UE Anglais scientifique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Tournure qui met l’action au premier plan, courante en science."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Subject + verb + object"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Tournure qui met l’action au premier plan, courante en science."
+   }
+  ]
+ },
+ {
+  "chapitre": 37,
+  "titre": "Linking words",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Linking words dans l’UE Anglais scientifique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Mots de liaison qui structurent l’argumentation."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Subject + verb + object"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Mots de liaison qui structurent l’argumentation."
+   }
+  ]
+ },
+ {
+  "chapitre": 38,
+  "titre": "Data description",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Data description dans l’UE Anglais scientifique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Vocabulaire pour décrire tendances et chiffres."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Subject + verb + object"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Vocabulaire pour décrire tendances et chiffres."
+   }
+  ]
+ },
+ {
+  "chapitre": 39,
+  "titre": "Citations",
+  "sections": [
+   {
+    "titre": "Introduction",
+    "texte": "Ce chapitre présente Citations dans l’UE Anglais scientifique."
+   },
+   {
+    "titre": "Notions clés",
+    "texte": "Références qui attribuent une idée à sa source."
+   },
+   {
+    "titre": "Formule",
+    "texte": "Subject + verb + object"
+   },
+   {
+    "titre": "Résumé",
+    "texte": "Références qui attribuent une idée à sa source."
+   }
+  ]
+ }
+]
